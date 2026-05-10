@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book Manager</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --bg: #f7f6f3;
+    --surface: #ffffff;
+    --border: #e4e2db;
+    --border-strong: #ccc9be;
+    --text: #1a1916;
+    --muted: #6b6860;
+    --hint: #9e9c95;
+    --accent: #1a1916;
+    --danger: #c0392b;
+    --danger-bg: #fdf2f1;
+    --high-bg: #edf5e0; --high-text: #2d6a12;
+    --med-bg: #fdf3e0; --med-text: #7a4f0a;
+    --low-bg: #f1f0ec; --low-text: #5a5851;
+    --radius: 8px;
+    --radius-lg: 12px;
+  }
+
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: var(--bg); color: var(--text); font-size: 14px; line-height: 1.5; }
+
+  header { background: var(--surface); border-bottom: 1px solid var(--border); padding: 14px 24px; display: flex; align-items: center; gap: 16px; position: sticky; top: 0; z-index: 10; }
+  header h1 { font-size: 16px; font-weight: 600; flex: 1; }
+  .header-stats { font-size: 12px; color: var(--muted); display: flex; gap: 16px; }
+  .header-stats span strong { color: var(--text); }
+
+  .toolbar { padding: 14px 24px; display: flex; gap: 8px; flex-wrap: wrap; align-items: center; background: var(--surface); border-bottom: 1px solid var(--border); }
+  .toolbar input[type=text] { flex: 1; min-width: 200px; padding: 7px 11px; border: 1px solid var(--border-strong); border-radius: var(--radius); font-size: 13px; background: var(--bg); color: var(--text); outline: none; }
+  .toolbar input[type=text]:focus { border-color: var(--accent); }
+  .toolbar select { padding: 7px 10px; border: 1px solid var(--border-strong); border-radius: var(--radius); font-size: 13px; background: var(--bg); color: var(--text); cursor: pointer; outline: none; }
+
+  .main { padding: 20px 24px; max-width: 1100px; margin: 0 auto; }
+
+  .cat-block { margin-bottom: 24px; }
+  .cat-header { display: flex; align-items: center; gap: 10px; padding: 10px 0 8px; cursor: pointer; user-select: none; border-bottom: 1px solid var(--border); margin-bottom: 10px; }
+  .cat-pill { font-size: 11px; font-weight: 600; padding: 3px 11px; border-radius: 20px; }
+  .cat-count { font-size: 12px; color: var(--muted); margin-left: auto; }
+  .chev { color: var(--hint); font-size: 12px; transition: transform .2s; }
+  .chev.open { transform: rotate(90deg); }
+
+  .sub-label { font-size: 11px; font-weight: 600; color: var(--hint); text-transform: uppercase; letter-spacing: .07em; margin: 14px 0 6px; }
+
+  table { width: 100%; border-collapse: collapse; }
+  tr.book-row { border-bottom: 1px solid var(--border); }
+  tr.book-row:last-child { border-bottom: none; }
+  tr.book-row:hover { background: var(--bg); }
+  td { padding: 8px 10px; vertical-align: middle; }
+  td.td-title { font-weight: 500; min-width: 220px; }
+  td.td-title a { color: inherit; text-decoration: none; }
+  td.td-title a:hover { text-decoration: underline; color: #1a6fb5; }
+  td.td-author { color: var(--muted); font-size: 13px; min-width: 160px; }
+  td.td-rel { width: 110px; }
+  td.td-price { color: var(--muted); width: 80px; text-align: right; font-size: 12px; }
+  .rel-pill { display: inline-block; font-size: 11px; font-weight: 500; padding: 2px 9px; border-radius: 20px; }
+  .rel-high { background: var(--high-bg); color: var(--high-text); }
+  .rel-med  { background: var(--med-bg);  color: var(--med-text);  }
+  .rel-low  { background: var(--low-bg);  color: var(--low-text);  }
+
+  .collapsed .book-table, .collapsed .sub-label { display: none; }
+
+  .empty { padding: 40px 0; text-align: center; color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>📚 Book Manager</h1>
+  <div class="header-stats" id="header-stats"></div>
+</header>
+
+<div class="toolbar">
+  <input type="text" id="search" placeholder="Search titles or authors…" oninput="renderList()">
+  <select id="catFilter" onchange="renderList()"><option value="">All categories</option></select>
+  <select id="relFilter" onchange="renderList()">
+    <option value="">All relevance</option>
+    <option value="high">High</option>
+    <option value="med">Medium</option>
+    <option value="low">Low</option>
+  </select>
+</div>
+
+<div class="main" id="main"></div>
+
+<script>
+const CAT_META = {
+  theology:  { label: 'Theology & Spirituality',      bg: '#deeeff', color: '#1a4a7a' },
+  philosophy:{ label: 'Philosophy',                    bg: '#dff0db', color: '#1e5c0e' },
+  media:     { label: 'Media, Civic & CivicShield',    bg: '#fde8df', color: '#7a2c0e' },
+  africa:    { label: 'African & Diaspora Studies',    bg: '#fdf0d5', color: '#7a4500' },
+  tech:      { label: 'Technology & Computer Science', bg: '#d6f5ea', color: '#0a5c3a' },
+  history:   { label: 'History, Politics & Society',   bg: '#ece9ff', color: '#3a2fa0' },
+  finance:   { label: 'Finance & Economics',           bg: '#fff3d5', color: '#7a5200' },
+  fiction:   { label: 'Fiction & Literature',          bg: '#fde2ee', color: '#7a1a45' },
+  other:     { label: 'Other & Miscellaneous',         bg: '#f0eeea', color: '#4a4840' },
+};
+
+let books = [];
+
+async function loadBooks() {
+  const res = await fetch('./books.json');
+  books = await res.json();
+  populateCatFilter();
+  renderList();
+}
+
+function populateCatFilter() {
+  const sel = document.getElementById('catFilter');
+  sel.innerHTML = '<option value="">All categories</option>';
+  Object.entries(CAT_META).forEach(([id, m]) => {
+    sel.innerHTML += `<option value="${id}">${m.label}</option>`;
+  });
+}
+
+function getFiltered() {
+  const s = document.getElementById('search').value.toLowerCase();
+  const cf = document.getElementById('catFilter').value;
+  const rf = document.getElementById('relFilter').value;
+  return books.filter(b => {
+    if (cf && b.cat !== cf) return false;
+    if (rf && b.rel !== rf) return false;
+    if (s && !b.title.toLowerCase().includes(s) && !b.author.toLowerCase().includes(s)) return false;
+    return true;
+  });
+}
+
+function renderList() {
+  const filtered = getFiltered();
+  const byCat = {};
+  filtered.forEach(b => {
+    if (!byCat[b.cat]) byCat[b.cat] = {};
+    if (!byCat[b.cat][b.sub]) byCat[b.cat][b.sub] = [];
+    byCat[b.cat][b.sub].push(b);
+  });
+
+  const hi = filtered.filter(b => b.rel === 'high').length;
+  document.getElementById('header-stats').innerHTML =
+    `<span>${filtered.length} of <strong>${books.length}</strong> books</span>
+     <span><strong>${hi}</strong> high relevance</span>
+     <span><strong>${Object.keys(byCat).length}</strong> categories</span>`;
+
+  const main = document.getElementById('main');
+  if (!filtered.length) {
+    main.innerHTML = '<p class="empty">No books match your filters.</p>';
+    return;
+  }
+
+  let html = '';
+  for (const [catId, subs] of Object.entries(byCat)) {
+    const m = CAT_META[catId] || { label: catId, bg: '#eee', color: '#333' };
+    const total = Object.values(subs).reduce((a, arr) => a + arr.length, 0);
+    html += `<div class="cat-block" id="cb-${catId}">
+      <div class="cat-header" onclick="toggleCat('cb-${catId}')">
+        <span class="cat-pill" style="background:${m.bg};color:${m.color}">${m.label}</span>
+        <span class="cat-count">${total} book${total !== 1 ? 's' : ''}</span>
+        <span class="chev open">&#9654;</span>
+      </div>`;
+
+    for (const [sub, bks] of Object.entries(subs)) {
+      html += `<div class="sub-label">${sub}</div>
+        <table class="book-table"><tbody>`;
+      bks.forEach(b => {
+        const titleHtml = b.amazonUrl
+          ? `<a href="${esc(b.amazonUrl)}" target="_blank" rel="noopener noreferrer">${esc(b.title)}</a>`
+          : esc(b.title);
+        html += `<tr class="book-row">
+          <td class="td-title">${titleHtml}</td>
+          <td class="td-author">${esc(b.author)}</td>
+          <td class="td-rel"><span class="rel-pill rel-${b.rel}">${b.rel === 'high' ? 'High' : b.rel === 'med' ? 'Medium' : 'Low'}</span></td>
+          <td class="td-price">${esc(b.price || '–')}</td>
+        </tr>`;
+      });
+      html += '</tbody></table>';
+    }
+    html += '</div>';
+  }
+  main.innerHTML = html;
+}
+
+function toggleCat(id) {
+  const el = document.getElementById(id);
+  el.classList.toggle('collapsed');
+  el.querySelector('.chev').classList.toggle('open');
+}
+
+function esc(str) {
+  return String(str).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+
+loadBooks();
+</script>
+</body>
+</html>

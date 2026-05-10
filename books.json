@@ -1,0 +1,3792 @@
+[
+  {
+    "id": 1,
+    "title": "Early Christian Lives",
+    "author": "Athanasius, Jerome",
+    "cat": "theology",
+    "sub": "Patristics & Church Fathers",
+    "rel": "high",
+    "price": "$16.49",
+    "amazonUrl": "https://www.amazon.com/s?k=Early+Christian+Lives+Athanasius%2C+Jerome"
+  },
+  {
+    "id": 2,
+    "title": "The Essential Rumi",
+    "author": "Jalal al-Din Rumi",
+    "cat": "fiction",
+    "sub": "Mysticism & Sufi Poetry",
+    "rel": "high",
+    "price": "$10.99",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Essential+Rumi+Jalal+al-Din+Rumi"
+  },
+  {
+    "id": 3,
+    "title": "Neo-Colonialism: The Last Stage of Imperialism",
+    "author": "Kwame Nkrumah",
+    "cat": "africa",
+    "sub": "African History & Politics",
+    "rel": "high",
+    "price": "$68.46",
+    "amazonUrl": "https://www.amazon.com/s?k=Neo-Colonialism%3A+The+Last+Stage+of+Imperialism+Kwame+Nkrumah"
+  },
+  {
+    "id": 5,
+    "title": "The Spiritual Exercises",
+    "author": "St. Ignatius of Loyola",
+    "cat": "theology",
+    "sub": "Catholic & Broad Christian Mysticism",
+    "rel": "high",
+    "price": "$6.00",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Spiritual+Exercises+St.+Ignatius+of+Loyola"
+  },
+  {
+    "id": 6,
+    "title": "The Healing Wisdom of Africa",
+    "author": "Malidoma Patrice Some",
+    "cat": "africa",
+    "sub": "African Diaspora Spirituality",
+    "rel": "high",
+    "price": "$12.93",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Healing+Wisdom+of+Africa+Malidoma+Patrice+Some"
+  },
+  {
+    "id": 7,
+    "title": "Trust Me, I'm Lying",
+    "author": "Ryan Holiday",
+    "cat": "media",
+    "sub": "Media Literacy & Manipulation",
+    "rel": "high",
+    "price": "$14.08",
+    "amazonUrl": "https://www.amazon.com/s?k=Trust+Me%2C+I%27m+Lying+Ryan+Holiday"
+  },
+  {
+    "id": 8,
+    "title": "A Study of Numbers",
+    "author": "R. A. Schwaller de Lubicz",
+    "cat": "philosophy",
+    "sub": "Mathematics & Logic",
+    "rel": "med",
+    "price": "$12.95",
+    "amazonUrl": "https://www.amazon.com/s?k=A+Study+of+Numbers+R.+A.+Schwaller+de+Lubicz"
+  },
+  {
+    "id": 9,
+    "title": "A Hunter-Gatherer's Guide to the 21st Century",
+    "author": "Heying, Weinstein",
+    "cat": "media",
+    "sub": "Rhetoric, Psychology & Persuasion",
+    "rel": "med",
+    "price": "$13.90",
+    "amazonUrl": "https://www.amazon.com/s?k=A+Hunter-Gatherer%27s+Guide+to+the+21st+Century+Heying%2C+Weinstein"
+  },
+  {
+    "id": 10,
+    "title": "I Write Because Nobody Listens",
+    "author": "Brittany Monae",
+    "cat": "africa",
+    "sub": "African American History & Voices",
+    "rel": "med",
+    "price": "$14.44",
+    "amazonUrl": "https://www.amazon.com/s?k=I+Write+Because+Nobody+Listens+Brittany+Monae"
+  },
+  {
+    "id": 11,
+    "title": "Anselm's Pursuit of Joy",
+    "author": "Gavin R. Ortlund",
+    "cat": "philosophy",
+    "sub": "Classical & Medieval Philosophy",
+    "rel": "high",
+    "price": "$75.00",
+    "amazonUrl": "https://www.amazon.com/s?k=Anselm%27s+Pursuit+of+Joy+Gavin+R.+Ortlund"
+  },
+  {
+    "id": 12,
+    "title": "Memories, Dreams, Reflections",
+    "author": "Carl G. Jung",
+    "cat": "other",
+    "sub": "Psychology & Brain Science",
+    "rel": "high",
+    "price": "$13.26",
+    "amazonUrl": "https://www.amazon.com/s?k=Memories%2C+Dreams%2C+Reflections+Carl+G.+Jung"
+  },
+  {
+    "id": 13,
+    "title": "Man and His Symbols",
+    "author": "Carl G. Jung",
+    "cat": "other",
+    "sub": "Psychology & Brain Science",
+    "rel": "high",
+    "price": "$12.59",
+    "amazonUrl": "https://www.amazon.com/s?k=Man+and+His+Symbols+Carl+G.+Jung"
+  },
+  {
+    "id": 14,
+    "title": "THE LADDER OF DIVINE ASCENT",
+    "author": "John of the Ladder",
+    "cat": "theology",
+    "sub": "Orthodox Spirituality",
+    "rel": "high",
+    "price": "$11.89",
+    "amazonUrl": "https://www.amazon.com/s?k=THE+LADDER+OF+DIVINE+ASCENT+John+of+the+Ladder"
+  },
+  {
+    "id": 15,
+    "title": "Midrash Shmuel",
+    "author": "Rabbi Avrohom Yaakov Rodkin",
+    "cat": "theology",
+    "sub": "Biblical Studies & Hermeneutics",
+    "rel": "med",
+    "price": "$22.99",
+    "amazonUrl": "https://www.amazon.com/s?k=Midrash+Shmuel+Rabbi+Avrohom+Yaakov+Rodkin"
+  },
+  {
+    "id": 16,
+    "title": "Miracles",
+    "author": "C. S. Lewis",
+    "cat": "philosophy",
+    "sub": "C.S. Lewis & Christian Apologetics",
+    "rel": "high",
+    "price": "$7.99",
+    "amazonUrl": "https://www.amazon.com/s?k=Miracles+C.+S.+Lewis"
+  },
+  {
+    "id": 17,
+    "title": "Divine Names",
+    "author": "Dionysius the Areopagite",
+    "cat": "theology",
+    "sub": "Patristics & Church Fathers",
+    "rel": "high",
+    "price": "$8.99",
+    "amazonUrl": "https://www.amazon.com/s?k=Divine+Names+Dionysius+the+Areopagite"
+  },
+  {
+    "id": 18,
+    "title": "Church of Rome at the Bar of History",
+    "author": "William David Webster",
+    "cat": "theology",
+    "sub": "Catholic & Broad Christian Mysticism",
+    "rel": "low",
+    "price": "\u2013",
+    "amazonUrl": "https://www.amazon.com/s?k=Church+of+Rome+at+the+Bar+of+History+William+David+Webster"
+  },
+  {
+    "id": 19,
+    "title": "How To Make A Negro Christian",
+    "author": "Kamau Makesi-Tehuti",
+    "cat": "theology",
+    "sub": "Faith, Race & Liberation",
+    "rel": "high",
+    "price": "\u2013",
+    "amazonUrl": "https://www.amazon.com/s?k=How+To+Make+A+Negro+Christian+Kamau+Makesi-Tehuti"
+  },
+  {
+    "id": 20,
+    "title": "Mathematics Form and Function",
+    "author": "Saunders MacLane",
+    "cat": "philosophy",
+    "sub": "Mathematics & Logic",
+    "rel": "med",
+    "price": "$122.32",
+    "amazonUrl": "https://www.amazon.com/s?k=Mathematics+Form+and+Function+Saunders+MacLane"
+  },
+  {
+    "id": 21,
+    "title": "Commentary on the NT Use of the OT",
+    "author": "D. A. Carson, G. K. Beale",
+    "cat": "theology",
+    "sub": "Biblical Studies & Hermeneutics",
+    "rel": "high",
+    "price": "$63.79",
+    "amazonUrl": "https://www.amazon.com/s?k=Commentary+on+the+NT+Use+of+the+OT+D.+A.+Carson%2C+G.+K.+Beale"
+  },
+  {
+    "id": 22,
+    "title": "The Language of Creation",
+    "author": "Matthieu Pageau",
+    "cat": "theology",
+    "sub": "Biblical Studies & Hermeneutics",
+    "rel": "high",
+    "price": "$20.00",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Language+of+Creation+Matthieu+Pageau"
+  },
+  {
+    "id": 23,
+    "title": "On Christian Doctrine",
+    "author": "St. Augustine",
+    "cat": "philosophy",
+    "sub": "Classical & Medieval Philosophy",
+    "rel": "high",
+    "price": "$8.95",
+    "amazonUrl": "https://www.amazon.com/s?k=On+Christian+Doctrine+St.+Augustine"
+  },
+  {
+    "id": 24,
+    "title": "Eusebius: The Church History",
+    "author": "Eusebius",
+    "cat": "theology",
+    "sub": "NT Wright & Key Scholars",
+    "rel": "high",
+    "price": "$16.21",
+    "amazonUrl": "https://www.amazon.com/s?k=Eusebius%3A+The+Church+History+Eusebius"
+  },
+  {
+    "id": 25,
+    "title": "Foxe's Book of Martyrs",
+    "author": "John Foxe",
+    "cat": "theology",
+    "sub": "Catholic & Broad Christian Mysticism",
+    "rel": "med",
+    "price": "$9.74",
+    "amazonUrl": "https://www.amazon.com/s?k=Foxe%27s+Book+of+Martyrs+John+Foxe"
+  },
+  {
+    "id": 26,
+    "title": "The Mountain of Silence",
+    "author": "Kyriacos C. Markides",
+    "cat": "theology",
+    "sub": "Orthodox Spirituality",
+    "rel": "high",
+    "price": "$17.20",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Mountain+of+Silence+Kyriacos+C.+Markides"
+  },
+  {
+    "id": 27,
+    "title": "Saint Paisios of Mount Athos",
+    "author": "Hieromonk Isaac",
+    "cat": "theology",
+    "sub": "Orthodox Spirituality",
+    "rel": "med",
+    "price": "$50.59",
+    "amazonUrl": "https://www.amazon.com/s?k=Saint+Paisios+of+Mount+Athos+Hieromonk+Isaac"
+  },
+  {
+    "id": 28,
+    "title": "My Stroke of Insight",
+    "author": "Jill Bolte Taylor",
+    "cat": "other",
+    "sub": "Psychology & Brain Science",
+    "rel": "high",
+    "price": "$14.92",
+    "amazonUrl": "https://www.amazon.com/s?k=My+Stroke+of+Insight+Jill+Bolte+Taylor"
+  },
+  {
+    "id": 29,
+    "title": "Inner River",
+    "author": "Kyriacos C. Markides",
+    "cat": "theology",
+    "sub": "Orthodox Spirituality",
+    "rel": "high",
+    "price": "$15.20",
+    "amazonUrl": "https://www.amazon.com/s?k=Inner+River+Kyriacos+C.+Markides"
+  },
+  {
+    "id": 30,
+    "title": "Selective Breeding and the Birth of Philosophy",
+    "author": "Costin Vlad Alamariu",
+    "cat": "philosophy",
+    "sub": "Modern & Contemporary Philosophy",
+    "rel": "med",
+    "price": "$29.69",
+    "amazonUrl": "https://www.amazon.com/s?k=Selective+Breeding+and+the+Birth+of+Philosophy+Costin+Vlad+Alamariu"
+  },
+  {
+    "id": 31,
+    "title": "Enduring Love",
+    "author": "Fr Josiah Trenham",
+    "cat": "theology",
+    "sub": "Marriage, Family & Spiritual Formation",
+    "rel": "med",
+    "price": "$29.99",
+    "amazonUrl": "https://www.amazon.com/s?k=Enduring+Love+Fr+Josiah+Trenham"
+  },
+  {
+    "id": 32,
+    "title": "Divine Eros",
+    "author": "Daniel K. Griggs",
+    "cat": "theology",
+    "sub": "Patristics & Church Fathers",
+    "rel": "high",
+    "price": "$36.00",
+    "amazonUrl": "https://www.amazon.com/s?k=Divine+Eros+Daniel+K.+Griggs"
+  },
+  {
+    "id": 33,
+    "title": "The Resurrection of the Son of God",
+    "author": "N. T. Wright",
+    "cat": "theology",
+    "sub": "NT Wright & Key Scholars",
+    "rel": "high",
+    "price": "$32.96",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Resurrection+of+the+Son+of+God+N.+T.+Wright"
+  },
+  {
+    "id": 34,
+    "title": "Religious Potential of the Child",
+    "author": "Sofia Cavalletti",
+    "cat": "theology",
+    "sub": "Marriage, Family & Spiritual Formation",
+    "rel": "med",
+    "price": "$28.00",
+    "amazonUrl": "https://www.amazon.com/s?k=Religious+Potential+of+the+Child+Sofia+Cavalletti"
+  },
+  {
+    "id": 35,
+    "title": "The Confession of Saint Patrick",
+    "author": "Saint Patrick",
+    "cat": "theology",
+    "sub": "Catholic & Broad Christian Mysticism",
+    "rel": "med",
+    "price": "$9.73",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Confession+of+Saint+Patrick+Saint+Patrick"
+  },
+  {
+    "id": 36,
+    "title": "How to Tell the Truth",
+    "author": "Preston Perry, Jackie Hill Perry",
+    "cat": "theology",
+    "sub": "Contemporary Christian Living",
+    "rel": "med",
+    "price": "$13.49",
+    "amazonUrl": "https://www.amazon.com/s?k=How+to+Tell+the+Truth+Preston+Perry%2C+Jackie+Hill+Perry"
+  },
+  {
+    "id": 37,
+    "title": "Letters from Father Seraphim",
+    "author": "Seraphim Rose",
+    "cat": "theology",
+    "sub": "Orthodox Spirituality",
+    "rel": "med",
+    "price": "\u2013",
+    "amazonUrl": "https://www.amazon.com/s?k=Letters+from+Father+Seraphim+Seraphim+Rose"
+  },
+  {
+    "id": 38,
+    "title": "St. Ephrem the Syrian: Hymns On Paradise",
+    "author": "St. Ephrem the Syrian",
+    "cat": "theology",
+    "sub": "Patristics & Church Fathers",
+    "rel": "med",
+    "price": "$19.00",
+    "amazonUrl": "https://www.amazon.com/s?k=St.+Ephrem+the+Syrian%3A+Hymns+On+Paradise+St.+Ephrem+the+Syrian"
+  },
+  {
+    "id": 39,
+    "title": "Parenting Toward the Kingdom",
+    "author": "Philip Mamalakis",
+    "cat": "theology",
+    "sub": "Marriage, Family & Spiritual Formation",
+    "rel": "med",
+    "price": "$16.59",
+    "amazonUrl": "https://www.amazon.com/s?k=Parenting+Toward+the+Kingdom+Philip+Mamalakis"
+  },
+  {
+    "id": 41,
+    "title": "THE MAN WHO KNEW TOO MUCH",
+    "author": "G. K. Chesterton",
+    "cat": "philosophy",
+    "sub": "C.S. Lewis & Christian Apologetics",
+    "rel": "med",
+    "price": "$11.99",
+    "amazonUrl": "https://www.amazon.com/s?k=THE+MAN+WHO+KNEW+TOO+MUCH+G.+K.+Chesterton"
+  },
+  {
+    "id": 42,
+    "title": "The Reckless Way of Love",
+    "author": "Dorothy Day",
+    "cat": "theology",
+    "sub": "Catholic & Broad Christian Mysticism",
+    "rel": "med",
+    "price": "$11.18",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Reckless+Way+of+Love+Dorothy+Day"
+  },
+  {
+    "id": 43,
+    "title": "Sacred Fire",
+    "author": "Ronald Rolheiser",
+    "cat": "theology",
+    "sub": "Catholic & Broad Christian Mysticism",
+    "rel": "med",
+    "price": "$9.90",
+    "amazonUrl": "https://www.amazon.com/s?k=Sacred+Fire+Ronald+Rolheiser"
+  },
+  {
+    "id": 44,
+    "title": "Gifts of the Desert",
+    "author": "Kyriacos C. Markides",
+    "cat": "theology",
+    "sub": "Orthodox Spirituality",
+    "rel": "high",
+    "price": "$19.00",
+    "amazonUrl": "https://www.amazon.com/s?k=Gifts+of+the+Desert+Kyriacos+C.+Markides"
+  },
+  {
+    "id": 45,
+    "title": "Christ and Culture",
+    "author": "H. Richard Niebuhr",
+    "cat": "theology",
+    "sub": "Faith, Race & Liberation",
+    "rel": "high",
+    "price": "$10.00",
+    "amazonUrl": "https://www.amazon.com/s?k=Christ+and+Culture+H.+Richard+Niebuhr"
+  },
+  {
+    "id": 46,
+    "title": "The Heresy of Orthodoxy",
+    "author": "K\u00f6stenberger, Kruger",
+    "cat": "theology",
+    "sub": "Protestant & Reformed Theology",
+    "rel": "med",
+    "price": "$17.98",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Heresy+of+Orthodoxy+K%C3%B6stenberger%2C+Kruger"
+  },
+  {
+    "id": 47,
+    "title": "The Kingdom of God is Within You",
+    "author": "Leo Tolstoy",
+    "cat": "theology",
+    "sub": "Faith, Race & Liberation",
+    "rel": "high",
+    "price": "$9.99",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Kingdom+of+God+is+Within+You+Leo+Tolstoy"
+  },
+  {
+    "id": 48,
+    "title": "Letters to the Churches",
+    "author": "St Ignatius of Antioch",
+    "cat": "theology",
+    "sub": "Patristics & Church Fathers",
+    "rel": "high",
+    "price": "$6.90",
+    "amazonUrl": "https://www.amazon.com/s?k=Letters+to+the+Churches+St+Ignatius+of+Antioch"
+  },
+  {
+    "id": 49,
+    "title": "Letters to the Church",
+    "author": "Francis Chan",
+    "cat": "theology",
+    "sub": "Contemporary Christian Living",
+    "rel": "med",
+    "price": "$14.53",
+    "amazonUrl": "https://www.amazon.com/s?k=Letters+to+the+Church+Francis+Chan"
+  },
+  {
+    "id": 50,
+    "title": "The Prophetic Imagination",
+    "author": "Walter Brueggemann",
+    "cat": "theology",
+    "sub": "Faith, Race & Liberation",
+    "rel": "high",
+    "price": "$20.40",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Prophetic+Imagination+Walter+Brueggemann"
+  },
+  {
+    "id": 51,
+    "title": "A Little Life",
+    "author": "Hanya Yanagihara",
+    "cat": "fiction",
+    "sub": "Literary Canon & Essays",
+    "rel": "med",
+    "price": "$10.29",
+    "amazonUrl": "https://www.amazon.com/s?k=A+Little+Life+Hanya+Yanagihara"
+  },
+  {
+    "id": 52,
+    "title": "Jesus and the Disinherited",
+    "author": "Howard Thurman",
+    "cat": "theology",
+    "sub": "Faith, Race & Liberation",
+    "rel": "high",
+    "price": "$13.37",
+    "amazonUrl": "https://www.amazon.com/s?k=Jesus+and+the+Disinherited+Howard+Thurman"
+  },
+  {
+    "id": 53,
+    "title": "Meditations of the Heart",
+    "author": "Howard Thurman",
+    "cat": "theology",
+    "sub": "Faith, Race & Liberation",
+    "rel": "high",
+    "price": "$18.64",
+    "amazonUrl": "https://www.amazon.com/s?k=Meditations+of+the+Heart+Howard+Thurman"
+  },
+  {
+    "id": 54,
+    "title": "Deeper: Real Change for Real Sinners",
+    "author": "Dane Ortlund",
+    "cat": "theology",
+    "sub": "Contemporary Christian Living",
+    "rel": "high",
+    "price": "$17.88",
+    "amazonUrl": "https://www.amazon.com/s?k=Deeper%3A+Real+Change+for+Real+Sinners+Dane+Ortlund"
+  },
+  {
+    "id": 55,
+    "title": "The Fasting Practice",
+    "author": "Practicing the Way",
+    "cat": "theology",
+    "sub": "Contemporary Christian Living",
+    "rel": "med",
+    "price": "$14.00",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Fasting+Practice+Practicing+the+Way"
+  },
+  {
+    "id": 56,
+    "title": "God's Chosen Fast",
+    "author": "Arthur Wallis",
+    "cat": "theology",
+    "sub": "Contemporary Christian Living",
+    "rel": "med",
+    "price": "$8.38",
+    "amazonUrl": "https://www.amazon.com/s?k=God%27s+Chosen+Fast+Arthur+Wallis"
+  },
+  {
+    "id": 57,
+    "title": "The Simple Path to Wealth",
+    "author": "J L Collins",
+    "cat": "finance",
+    "sub": "Personal Finance & Wealth",
+    "rel": "high",
+    "price": "$27.06",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Simple+Path+to+Wealth+J+L+Collins"
+  },
+  {
+    "id": 58,
+    "title": "The Psychology of Money",
+    "author": "Morgan Housel",
+    "cat": "finance",
+    "sub": "Personal Finance & Wealth",
+    "rel": "high",
+    "price": "$10.99",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Psychology+of+Money+Morgan+Housel"
+  },
+  {
+    "id": 59,
+    "title": "Systems Programming",
+    "author": "John J. Donovan",
+    "cat": "tech",
+    "sub": "Systems & Architecture",
+    "rel": "med",
+    "price": "\u2013",
+    "amazonUrl": "https://www.amazon.com/s?k=Systems+Programming+John+J.+Donovan"
+  },
+  {
+    "id": 60,
+    "title": "I See Satan Fall Like Lightning",
+    "author": "Ren\u00e9 Girard",
+    "cat": "philosophy",
+    "sub": "Mimetic Theory (Ren\u00e9 Girard)",
+    "rel": "high",
+    "price": "$24.05",
+    "amazonUrl": "https://www.amazon.com/s?k=I+See+Satan+Fall+Like+Lightning+Ren%C3%A9+Girard"
+  },
+  {
+    "id": 61,
+    "title": "Things Hidden Since the Foundation of the World",
+    "author": "Ren\u00e9 Girard",
+    "cat": "philosophy",
+    "sub": "Mimetic Theory (Ren\u00e9 Girard)",
+    "rel": "high",
+    "price": "$27.05",
+    "amazonUrl": "https://www.amazon.com/s?k=Things+Hidden+Since+the+Foundation+of+the+World+Ren%C3%A9+Girard"
+  },
+  {
+    "id": 62,
+    "title": "The Handmaid's Tale",
+    "author": "Margaret Atwood",
+    "cat": "fiction",
+    "sub": "African & World Literature",
+    "rel": "med",
+    "price": "$8.95",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Handmaid%27s+Tale+Margaret+Atwood"
+  },
+  {
+    "id": 63,
+    "title": "All Desire Is a Desire for Being",
+    "author": "Ren\u00e9 Girard",
+    "cat": "philosophy",
+    "sub": "Mimetic Theory (Ren\u00e9 Girard)",
+    "rel": "high",
+    "price": "$15.65",
+    "amazonUrl": "https://www.amazon.com/s?k=All+Desire+Is+a+Desire+for+Being+Ren%C3%A9+Girard"
+  },
+  {
+    "id": 64,
+    "title": "Leisure: The Basis of Culture",
+    "author": "Josef Pieper",
+    "cat": "philosophy",
+    "sub": "Classical & Medieval Philosophy",
+    "rel": "high",
+    "price": "$17.66",
+    "amazonUrl": "https://www.amazon.com/s?k=Leisure%3A+The+Basis+of+Culture+Josef+Pieper"
+  },
+  {
+    "id": 65,
+    "title": "The City of God: Books 1-10",
+    "author": "Saint Augustine",
+    "cat": "philosophy",
+    "sub": "Classical & Medieval Philosophy",
+    "rel": "high",
+    "price": "$9.99",
+    "amazonUrl": "https://www.amazon.com/s?k=The+City+of+God%3A+Books+1-10+Saint+Augustine"
+  },
+  {
+    "id": 66,
+    "title": "40 Questions About Interpreting the Bible",
+    "author": "Robert Plummer",
+    "cat": "theology",
+    "sub": "Biblical Studies & Hermeneutics",
+    "rel": "high",
+    "price": "$20.26",
+    "amazonUrl": "https://www.amazon.com/s?k=40+Questions+About+Interpreting+the+Bible+Robert+Plummer"
+  },
+  {
+    "id": 67,
+    "title": "40 Questions About Typology and Allegory",
+    "author": "Mitchell Chase",
+    "cat": "theology",
+    "sub": "Biblical Studies & Hermeneutics",
+    "rel": "high",
+    "price": "$19.82",
+    "amazonUrl": "https://www.amazon.com/s?k=40+Questions+About+Typology+and+Allegory+Mitchell+Chase"
+  },
+  {
+    "id": 68,
+    "title": "Hooked: How to Build Habit-Forming Products",
+    "author": "Nir Eyal",
+    "cat": "media",
+    "sub": "Media Literacy & Manipulation",
+    "rel": "high",
+    "price": "$14.55",
+    "amazonUrl": "https://www.amazon.com/s?k=Hooked%3A+How+to+Build+Habit-Forming+Products+Nir+Eyal"
+  },
+  {
+    "id": 69,
+    "title": "Battling to the End",
+    "author": "Ren\u00e9 Girard",
+    "cat": "philosophy",
+    "sub": "Mimetic Theory (Ren\u00e9 Girard)",
+    "rel": "med",
+    "price": "$21.91",
+    "amazonUrl": "https://www.amazon.com/s?k=Battling+to+the+End+Ren%C3%A9+Girard"
+  },
+  {
+    "id": 70,
+    "title": "The Divine Comedy",
+    "author": "Dante Alighieri",
+    "cat": "fiction",
+    "sub": "Russian & European Classics",
+    "rel": "high",
+    "price": "$17.36",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Divine+Comedy+Dante+Alighieri"
+  },
+  {
+    "id": 71,
+    "title": "Pseudo Dionysius: The Complete Works",
+    "author": "Pseudo Dionysius",
+    "cat": "theology",
+    "sub": "Patristics & Church Fathers",
+    "rel": "high",
+    "price": "$26.91",
+    "amazonUrl": "https://www.amazon.com/s?k=Pseudo+Dionysius%3A+The+Complete+Works+Pseudo+Dionysius"
+  },
+  {
+    "id": 72,
+    "title": "Meister Eckhart: Teacher and Preacher",
+    "author": "Meister Eckhart",
+    "cat": "theology",
+    "sub": "Patristics & Church Fathers",
+    "rel": "high",
+    "price": "$32.85",
+    "amazonUrl": "https://www.amazon.com/s?k=Meister+Eckhart%3A+Teacher+and+Preacher+Meister+Eckhart"
+  },
+  {
+    "id": 74,
+    "title": "Space, Time, and Spacetime",
+    "author": "Lawrence Sklar",
+    "cat": "philosophy",
+    "sub": "Mathematics & Logic",
+    "rel": "high",
+    "price": "$33.98",
+    "amazonUrl": "https://www.amazon.com/s?k=Space%2C+Time%2C+and+Spacetime+Lawrence+Sklar"
+  },
+  {
+    "id": 75,
+    "title": "Why Machines Learn",
+    "author": "Anil Ananthaswamy",
+    "cat": "media",
+    "sub": "Technology & AI",
+    "rel": "high",
+    "price": "$20.12",
+    "amazonUrl": "https://www.amazon.com/s?k=Why+Machines+Learn+Anil+Ananthaswamy"
+  },
+  {
+    "id": 76,
+    "title": "Liturgy in the Wilderness",
+    "author": "D J Marotta",
+    "cat": "theology",
+    "sub": "Contemporary Christian Living",
+    "rel": "med",
+    "price": "$14.40",
+    "amazonUrl": "https://www.amazon.com/s?k=Liturgy+in+the+Wilderness+D+J+Marotta"
+  },
+  {
+    "id": 77,
+    "title": "Deep Anglicanism",
+    "author": "Gerald McDermott",
+    "cat": "theology",
+    "sub": "Protestant & Reformed Theology",
+    "rel": "med",
+    "price": "$15.49",
+    "amazonUrl": "https://www.amazon.com/s?k=Deep+Anglicanism+Gerald+McDermott"
+  },
+  {
+    "id": 78,
+    "title": "Letters to a Future Saint",
+    "author": "Brad East",
+    "cat": "theology",
+    "sub": "Contemporary Christian Living",
+    "rel": "med",
+    "price": "$23.29",
+    "amazonUrl": "https://www.amazon.com/s?k=Letters+to+a+Future+Saint+Brad+East"
+  },
+  {
+    "id": 79,
+    "title": "Frames of Mind: Theory of Multiple Intelligences",
+    "author": "Howard Gardner",
+    "cat": "media",
+    "sub": "Technology & AI",
+    "rel": "high",
+    "price": "$18.73",
+    "amazonUrl": "https://www.amazon.com/s?k=Frames+of+Mind%3A+Theory+of+Multiple+Intelligences+Howard+Gardner"
+  },
+  {
+    "id": 80,
+    "title": "White Nights",
+    "author": "Fyodor Dostoevsky",
+    "cat": "fiction",
+    "sub": "Russian & European Classics",
+    "rel": "high",
+    "price": "$4.35",
+    "amazonUrl": "https://www.amazon.com/s?k=White+Nights+Fyodor+Dostoevsky"
+  },
+  {
+    "id": 81,
+    "title": "God or Nothing",
+    "author": "Cardinal Robert Sarah",
+    "cat": "theology",
+    "sub": "Faith, Race & Liberation",
+    "rel": "high",
+    "price": "$18.09",
+    "amazonUrl": "https://www.amazon.com/s?k=God+or+Nothing+Cardinal+Robert+Sarah"
+  },
+  {
+    "id": 82,
+    "title": "Win Every Argument",
+    "author": "Mehdi Hasan",
+    "cat": "media",
+    "sub": "Media Literacy & Manipulation",
+    "rel": "high",
+    "price": "$14.16",
+    "amazonUrl": "https://www.amazon.com/s?k=Win+Every+Argument+Mehdi+Hasan"
+  },
+  {
+    "id": 83,
+    "title": "The Power of Silence",
+    "author": "Cardinal Robert Sarah",
+    "cat": "theology",
+    "sub": "Faith, Race & Liberation",
+    "rel": "med",
+    "price": "$15.83",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Power+of+Silence+Cardinal+Robert+Sarah"
+  },
+  {
+    "id": 84,
+    "title": "The Language of God",
+    "author": "Francis S. Collins",
+    "cat": "theology",
+    "sub": "Faith, Race & Liberation",
+    "rel": "med",
+    "price": "$12.44",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Language+of+God+Francis+S.+Collins"
+  },
+  {
+    "id": 85,
+    "title": "On Wealth and Poverty",
+    "author": "St John Chrysostom",
+    "cat": "theology",
+    "sub": "Patristics & Church Fathers",
+    "rel": "med",
+    "price": "$16.00",
+    "amazonUrl": "https://www.amazon.com/s?k=On+Wealth+and+Poverty+St+John+Chrysostom"
+  },
+  {
+    "id": 86,
+    "title": "On Social Justice",
+    "author": "St Basil the Great",
+    "cat": "theology",
+    "sub": "Patristics & Church Fathers",
+    "rel": "med",
+    "price": "$24.00",
+    "amazonUrl": "https://www.amazon.com/s?k=On+Social+Justice+St+Basil+the+Great"
+  },
+  {
+    "id": 87,
+    "title": "On the Incarnation",
+    "author": "Saint Athanasius",
+    "cat": "theology",
+    "sub": "Patristics & Church Fathers",
+    "rel": "high",
+    "price": "$22.00",
+    "amazonUrl": "https://www.amazon.com/s?k=On+the+Incarnation+Saint+Athanasius"
+  },
+  {
+    "id": 88,
+    "title": "Amusing Ourselves to Death",
+    "author": "Neil Postman",
+    "cat": "media",
+    "sub": "Media Literacy & Manipulation",
+    "rel": "high",
+    "price": "$10.44",
+    "amazonUrl": "https://www.amazon.com/s?k=Amusing+Ourselves+to+Death+Neil+Postman"
+  },
+  {
+    "id": 89,
+    "title": "The Seven Storey Mountain",
+    "author": "Thomas Merton",
+    "cat": "theology",
+    "sub": "Catholic & Broad Christian Mysticism",
+    "rel": "high",
+    "price": "$11.66",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Seven+Storey+Mountain+Thomas+Merton"
+  },
+  {
+    "id": 90,
+    "title": "God, Human, Animal, Machine",
+    "author": "Meghan O'Gieblyn",
+    "cat": "media",
+    "sub": "Media Literacy & Manipulation",
+    "rel": "high",
+    "price": "$15.04",
+    "amazonUrl": "https://www.amazon.com/s?k=God%2C+Human%2C+Animal%2C+Machine+Meghan+O%27Gieblyn"
+  },
+  {
+    "id": 91,
+    "title": "The Bitcoin Standard",
+    "author": "Saifedean Ammous",
+    "cat": "finance",
+    "sub": "Bitcoin & Decentralization",
+    "rel": "high",
+    "price": "$20.68",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Bitcoin+Standard+Saifedean+Ammous"
+  },
+  {
+    "id": 92,
+    "title": "The Consolation of Philosophy",
+    "author": "Boethius",
+    "cat": "philosophy",
+    "sub": "Classical & Medieval Philosophy",
+    "rel": "high",
+    "price": "$9.99",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Consolation+of+Philosophy+Boethius"
+  },
+  {
+    "id": 93,
+    "title": "Thomas Aquinas: Selected Writings",
+    "author": "Thomas Aquinas",
+    "cat": "philosophy",
+    "sub": "Classical & Medieval Philosophy",
+    "rel": "high",
+    "price": "$16.22",
+    "amazonUrl": "https://www.amazon.com/s?k=Thomas+Aquinas%3A+Selected+Writings+Thomas+Aquinas"
+  },
+  {
+    "id": 94,
+    "title": "When Politics Becomes Heresy",
+    "author": "Tim Perry",
+    "cat": "theology",
+    "sub": "Faith, Race & Liberation",
+    "rel": "med",
+    "price": "$6.58",
+    "amazonUrl": "https://www.amazon.com/s?k=When+Politics+Becomes+Heresy+Tim+Perry"
+  },
+  {
+    "id": 95,
+    "title": "Till We Have Faces",
+    "author": "C.S. Lewis",
+    "cat": "philosophy",
+    "sub": "C.S. Lewis & Christian Apologetics",
+    "rel": "high",
+    "price": "\u2013",
+    "amazonUrl": "https://www.amazon.com/s?k=Till+We+Have+Faces+C.S.+Lewis"
+  },
+  {
+    "id": 96,
+    "title": "Apodictic Treatises on the Procession of the Holy Spirit",
+    "author": "St Gregory Palamas",
+    "cat": "theology",
+    "sub": "Patristics & Church Fathers",
+    "rel": "med",
+    "price": "$29.00",
+    "amazonUrl": "https://www.amazon.com/s?k=Apodictic+Treatises+on+the+Procession+of+the+Holy+Spirit+St+Gregory+Palamas"
+  },
+  {
+    "id": 97,
+    "title": "We Shall See Him As He Is",
+    "author": "Archimandrite Sophrony Sakharov",
+    "cat": "theology",
+    "sub": "Orthodox Spirituality",
+    "rel": "high",
+    "price": "$15.00",
+    "amazonUrl": "https://www.amazon.com/s?k=We+Shall+See+Him+As+He+Is+Archimandrite+Sophrony+Sakharov"
+  },
+  {
+    "id": 98,
+    "title": "Understanding Worship",
+    "author": "Sam Storms",
+    "cat": "theology",
+    "sub": "Contemporary Christian Living",
+    "rel": "med",
+    "price": "$10.91",
+    "amazonUrl": "https://www.amazon.com/s?k=Understanding+Worship+Sam+Storms"
+  },
+  {
+    "id": 99,
+    "title": "The Love of Wisdom (Cowan)",
+    "author": "Steven B. Cowan, James S. Spiegel",
+    "cat": "philosophy",
+    "sub": "Modern & Contemporary Philosophy",
+    "rel": "high",
+    "price": "$24.99",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Love+of+Wisdom+%28Cowan%29+Steven+B.+Cowan%2C+James+S.+Spiegel"
+  },
+  {
+    "id": 100,
+    "title": "The Love of Wisdom (Davison)",
+    "author": "Andrew Davison",
+    "cat": "philosophy",
+    "sub": "Modern & Contemporary Philosophy",
+    "rel": "high",
+    "price": "$30.12",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Love+of+Wisdom+%28Davison%29+Andrew+Davison"
+  },
+  {
+    "id": 101,
+    "title": "Great Speeches by Frederick Douglass",
+    "author": "Frederick Douglass",
+    "cat": "africa",
+    "sub": "African American History & Voices",
+    "rel": "high",
+    "price": "$5.20",
+    "amazonUrl": "https://www.amazon.com/s?k=Great+Speeches+by+Frederick+Douglass+Frederick+Douglass"
+  },
+  {
+    "id": 102,
+    "title": "Bushido and Christianity",
+    "author": "Rev Takemi Sasamori",
+    "cat": "history",
+    "sub": "Interfaith & Comparative Religion",
+    "rel": "high",
+    "price": "$21.99",
+    "amazonUrl": "https://www.amazon.com/s?k=Bushido+and+Christianity+Rev+Takemi+Sasamori"
+  },
+  {
+    "id": 103,
+    "title": "African Philosophy: The Essential Readings",
+    "author": "Tsenay Serequeberhan",
+    "cat": "africa",
+    "sub": "African Philosophy",
+    "rel": "high",
+    "price": "$16.95",
+    "amazonUrl": "https://www.amazon.com/s?k=African+Philosophy%3A+The+Essential+Readings+Tsenay+Serequeberhan"
+  },
+  {
+    "id": 104,
+    "title": "Great Kingdoms of Africa",
+    "author": "John Parker",
+    "cat": "africa",
+    "sub": "African History & Politics",
+    "rel": "high",
+    "price": "$20.04",
+    "amazonUrl": "https://www.amazon.com/s?k=Great+Kingdoms+of+Africa+John+Parker"
+  },
+  {
+    "id": 105,
+    "title": "The Idea of Africa",
+    "author": "V. Y. Mudimbe",
+    "cat": "africa",
+    "sub": "African Philosophy",
+    "rel": "high",
+    "price": "$16.95",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Idea+of+Africa+V.+Y.+Mudimbe"
+  },
+  {
+    "id": 106,
+    "title": "Knowing God",
+    "author": "J. I. Packer",
+    "cat": "theology",
+    "sub": "Protestant & Reformed Theology",
+    "rel": "high",
+    "price": "$12.99",
+    "amazonUrl": "https://www.amazon.com/s?k=Knowing+God+J.+I.+Packer"
+  },
+  {
+    "id": 107,
+    "title": "TechGnosis",
+    "author": "Erik Davis",
+    "cat": "media",
+    "sub": "Media Literacy & Manipulation",
+    "rel": "high",
+    "price": "$18.19",
+    "amazonUrl": "https://www.amazon.com/s?k=TechGnosis+Erik+Davis"
+  },
+  {
+    "id": 108,
+    "title": "That Hideous Strength",
+    "author": "C.S. Lewis",
+    "cat": "philosophy",
+    "sub": "C.S. Lewis & Christian Apologetics",
+    "rel": "high",
+    "price": "$9.71",
+    "amazonUrl": "https://www.amazon.com/s?k=That+Hideous+Strength+C.S.+Lewis"
+  },
+  {
+    "id": 109,
+    "title": "The Constitution of the United States",
+    "author": "Founding Fathers",
+    "cat": "history",
+    "sub": "American History",
+    "rel": "high",
+    "price": "$9.99",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Constitution+of+the+United+States+Founding+Fathers"
+  },
+  {
+    "id": 110,
+    "title": "Washington: A Life",
+    "author": "Ron Chernow",
+    "cat": "history",
+    "sub": "American History",
+    "rel": "high",
+    "price": "$21.25",
+    "amazonUrl": "https://www.amazon.com/s?k=Washington%3A+A+Life+Ron+Chernow"
+  },
+  {
+    "id": 111,
+    "title": "Narrative of the Life of Frederick Douglass",
+    "author": "Frederick Douglass",
+    "cat": "africa",
+    "sub": "African American History & Voices",
+    "rel": "high",
+    "price": "$6.49",
+    "amazonUrl": "https://www.amazon.com/s?k=Narrative+of+the+Life+of+Frederick+Douglass+Frederick+Douglass"
+  },
+  {
+    "id": 113,
+    "title": "The Great Divorce",
+    "author": "C. S. Lewis",
+    "cat": "philosophy",
+    "sub": "C.S. Lewis & Christian Apologetics",
+    "rel": "high",
+    "price": "$12.99",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Great+Divorce+C.+S.+Lewis"
+  },
+  {
+    "id": 114,
+    "title": "The Screwtape Letters",
+    "author": "C. S. Lewis",
+    "cat": "philosophy",
+    "sub": "C.S. Lewis & Christian Apologetics",
+    "rel": "high",
+    "price": "$6.73",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Screwtape+Letters+C.+S.+Lewis"
+  },
+  {
+    "id": 115,
+    "title": "Mere Christianity",
+    "author": "C. S. Lewis",
+    "cat": "philosophy",
+    "sub": "C.S. Lewis & Christian Apologetics",
+    "rel": "high",
+    "price": "$11.38",
+    "amazonUrl": "https://www.amazon.com/s?k=Mere+Christianity+C.+S.+Lewis"
+  },
+  {
+    "id": 116,
+    "title": "The War of Art",
+    "author": "Steven Pressfield",
+    "cat": "media",
+    "sub": "Rhetoric, Psychology & Persuasion",
+    "rel": "high",
+    "price": "$15.02",
+    "amazonUrl": "https://www.amazon.com/s?k=The+War+of+Art+Steven+Pressfield"
+  },
+  {
+    "id": 117,
+    "title": "Hijacking Bitcoin",
+    "author": "Roger Ver, Jeffrey Tucker",
+    "cat": "finance",
+    "sub": "Bitcoin & Decentralization",
+    "rel": "high",
+    "price": "$19.99",
+    "amazonUrl": "https://www.amazon.com/s?k=Hijacking+Bitcoin+Roger+Ver%2C+Jeffrey+Tucker"
+  },
+  {
+    "id": 118,
+    "title": "Ryan Holiday 3 Books Collection",
+    "author": "Ryan Holiday",
+    "cat": "media",
+    "sub": "Rhetoric, Psychology & Persuasion",
+    "rel": "high",
+    "price": "$28.99",
+    "amazonUrl": "https://www.amazon.com/s?k=Ryan+Holiday+3+Books+Collection+Ryan+Holiday"
+  },
+  {
+    "id": 119,
+    "title": "Meister Eckhart: The Essential Sermons",
+    "author": "Meister Eckhart",
+    "cat": "theology",
+    "sub": "Patristics & Church Fathers",
+    "rel": "high",
+    "price": "$28.02",
+    "amazonUrl": "https://www.amazon.com/s?k=Meister+Eckhart%3A+The+Essential+Sermons+Meister+Eckhart"
+  },
+  {
+    "id": 120,
+    "title": "On the Trinity",
+    "author": "St. Augustine",
+    "cat": "philosophy",
+    "sub": "Classical & Medieval Philosophy",
+    "rel": "high",
+    "price": "$13.90",
+    "amazonUrl": "https://www.amazon.com/s?k=On+the+Trinity+St.+Augustine"
+  },
+  {
+    "id": 121,
+    "title": "Communion with God",
+    "author": "John Owen",
+    "cat": "theology",
+    "sub": "Protestant & Reformed Theology",
+    "rel": "high",
+    "price": "\u2013",
+    "amazonUrl": "https://www.amazon.com/s?k=Communion+with+God+John+Owen"
+  },
+  {
+    "id": 122,
+    "title": "Behave: The Biology of Humans",
+    "author": "Robert M. Sapolsky",
+    "cat": "media",
+    "sub": "Rhetoric, Psychology & Persuasion",
+    "rel": "high",
+    "price": "$12.88",
+    "amazonUrl": "https://www.amazon.com/s?k=Behave%3A+The+Biology+of+Humans+Robert+M.+Sapolsky"
+  },
+  {
+    "id": 123,
+    "title": "On Classical Trinitarianism",
+    "author": "Matthew Barrett",
+    "cat": "theology",
+    "sub": "Protestant & Reformed Theology",
+    "rel": "high",
+    "price": "$59.45",
+    "amazonUrl": "https://www.amazon.com/s?k=On+Classical+Trinitarianism+Matthew+Barrett"
+  },
+  {
+    "id": 124,
+    "title": "Salvation by Allegiance Alone",
+    "author": "Matthew W. Bates",
+    "cat": "theology",
+    "sub": "NT Wright & Key Scholars",
+    "rel": "high",
+    "price": "$15.99",
+    "amazonUrl": "https://www.amazon.com/s?k=Salvation+by+Allegiance+Alone+Matthew+W.+Bates"
+  },
+  {
+    "id": 125,
+    "title": "Praying Like Monks, Living Like Fools",
+    "author": "Tyler Staton",
+    "cat": "theology",
+    "sub": "Contemporary Christian Living",
+    "rel": "high",
+    "price": "$11.15",
+    "amazonUrl": "https://www.amazon.com/s?k=Praying+Like+Monks%2C+Living+Like+Fools+Tyler+Staton"
+  },
+  {
+    "id": 126,
+    "title": "The Ruthless Elimination of Hurry",
+    "author": "John Mark Comer",
+    "cat": "theology",
+    "sub": "Contemporary Christian Living",
+    "rel": "high",
+    "price": "$13.13",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Ruthless+Elimination+of+Hurry+John+Mark+Comer"
+  },
+  {
+    "id": 127,
+    "title": "Practicing the Way",
+    "author": "John Mark Comer",
+    "cat": "theology",
+    "sub": "Contemporary Christian Living",
+    "rel": "high",
+    "price": "$16.90",
+    "amazonUrl": "https://www.amazon.com/s?k=Practicing+the+Way+John+Mark+Comer"
+  },
+  {
+    "id": 128,
+    "title": "The Familiar Stranger: Holy Spirit",
+    "author": "Tyler Staton",
+    "cat": "theology",
+    "sub": "Contemporary Christian Living",
+    "rel": "high",
+    "price": "$13.36",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Familiar+Stranger%3A+Holy+Spirit+Tyler+Staton"
+  },
+  {
+    "id": 129,
+    "title": "The Space Trilogy (C.S. Lewis)",
+    "author": "C.S Lewis",
+    "cat": "philosophy",
+    "sub": "C.S. Lewis & Christian Apologetics",
+    "rel": "high",
+    "price": "$15.95",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Space+Trilogy+%28C.S.+Lewis%29+C.S+Lewis"
+  },
+  {
+    "id": 130,
+    "title": "Think and Grow Rich: A Black Choice",
+    "author": "Dennis Kimbro",
+    "cat": "africa",
+    "sub": "African American History & Voices",
+    "rel": "med",
+    "price": "$8.56",
+    "amazonUrl": "https://www.amazon.com/s?k=Think+and+Grow+Rich%3A+A+Black+Choice+Dennis+Kimbro"
+  },
+  {
+    "id": 131,
+    "title": "Wounded by Love",
+    "author": "Elder Porphyrios",
+    "cat": "theology",
+    "sub": "Orthodox Spirituality",
+    "rel": "high",
+    "price": "$31.29",
+    "amazonUrl": "https://www.amazon.com/s?k=Wounded+by+Love+Elder+Porphyrios"
+  },
+  {
+    "id": 132,
+    "title": "Gentle and Lowly",
+    "author": "Dane Ortlund",
+    "cat": "theology",
+    "sub": "Contemporary Christian Living",
+    "rel": "high",
+    "price": "$10.43",
+    "amazonUrl": "https://www.amazon.com/s?k=Gentle+and+Lowly+Dane+Ortlund"
+  },
+  {
+    "id": 133,
+    "title": "The Antiquities of the Jews",
+    "author": "Flavius Josephus",
+    "cat": "theology",
+    "sub": "NT Wright & Key Scholars",
+    "rel": "med",
+    "price": "$19.99",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Antiquities+of+the+Jews+Flavius+Josephus"
+  },
+  {
+    "id": 134,
+    "title": "Live No Lies",
+    "author": "John Mark Comer",
+    "cat": "theology",
+    "sub": "Contemporary Christian Living",
+    "rel": "high",
+    "price": "$13.76",
+    "amazonUrl": "https://www.amazon.com/s?k=Live+No+Lies+John+Mark+Comer"
+  },
+  {
+    "id": 135,
+    "title": "Eusebius' Ecclesiastical History",
+    "author": "Eusebius Pamphilus",
+    "cat": "theology",
+    "sub": "NT Wright & Key Scholars",
+    "rel": "high",
+    "price": "$12.91",
+    "amazonUrl": "https://www.amazon.com/s?k=Eusebius%27+Ecclesiastical+History+Eusebius+Pamphilus"
+  },
+  {
+    "id": 136,
+    "title": "The Problems of Philosophy",
+    "author": "Bertrand Russell",
+    "cat": "philosophy",
+    "sub": "Modern & Contemporary Philosophy",
+    "rel": "high",
+    "price": "$6.99",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Problems+of+Philosophy+Bertrand+Russell"
+  },
+  {
+    "id": 137,
+    "title": "The Spiritual Combat",
+    "author": "Lorenzo Scupoli",
+    "cat": "theology",
+    "sub": "Catholic & Broad Christian Mysticism",
+    "rel": "med",
+    "price": "$10.99",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Spiritual+Combat+Lorenzo+Scupoli"
+  },
+  {
+    "id": 138,
+    "title": "The Mystical Theology of the Eastern Church",
+    "author": "Vladimir Lossky",
+    "cat": "theology",
+    "sub": "Orthodox Spirituality",
+    "rel": "high",
+    "price": "$24.00",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Mystical+Theology+of+the+Eastern+Church+Vladimir+Lossky"
+  },
+  {
+    "id": 139,
+    "title": "On the Holy Spirit",
+    "author": "St. Basil the Great",
+    "cat": "theology",
+    "sub": "Patristics & Church Fathers",
+    "rel": "high",
+    "price": "$17.00",
+    "amazonUrl": "https://www.amazon.com/s?k=On+the+Holy+Spirit+St.+Basil+the+Great"
+  },
+  {
+    "id": 140,
+    "title": "On True Religion",
+    "author": "St Augustine",
+    "cat": "philosophy",
+    "sub": "Classical & Medieval Philosophy",
+    "rel": "high",
+    "price": "$9.99",
+    "amazonUrl": "https://www.amazon.com/s?k=On+True+Religion+St+Augustine"
+  },
+  {
+    "id": 141,
+    "title": "The Cradle, the Cross, and the Crown",
+    "author": "K\u00f6stenberger, Kellum",
+    "cat": "theology",
+    "sub": "Biblical Studies & Hermeneutics",
+    "rel": "high",
+    "price": "$52.10",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Cradle%2C+the+Cross%2C+and+the+Crown+K%C3%B6stenberger%2C+Kellum"
+  },
+  {
+    "id": 142,
+    "title": "The Hiding Place",
+    "author": "Corrie Ten Boom",
+    "cat": "theology",
+    "sub": "Catholic & Broad Christian Mysticism",
+    "rel": "med",
+    "price": "$10.43",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Hiding+Place+Corrie+Ten+Boom"
+  },
+  {
+    "id": 143,
+    "title": "The Mystical Presence",
+    "author": "John Williamson Nevin",
+    "cat": "theology",
+    "sub": "Protestant & Reformed Theology",
+    "rel": "med",
+    "price": "$13.99",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Mystical+Presence+John+Williamson+Nevin"
+  },
+  {
+    "id": 144,
+    "title": "Beginning with New Testament Greek",
+    "author": "Merkle, Plummer",
+    "cat": "theology",
+    "sub": "Biblical Studies & Hermeneutics",
+    "rel": "med",
+    "price": "$33.02",
+    "amazonUrl": "https://www.amazon.com/s?k=Beginning+with+New+Testament+Greek+Merkle%2C+Plummer"
+  },
+  {
+    "id": 145,
+    "title": "The Holy Spirit (Theology for the People of God)",
+    "author": "Gregg Allison",
+    "cat": "theology",
+    "sub": "NT Wright & Key Scholars",
+    "rel": "high",
+    "price": "$39.74",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Holy+Spirit+%28Theology+for+the+People+of+God%29+Gregg+Allison"
+  },
+  {
+    "id": 146,
+    "title": "Systematic Theology Vol. 1 (Wellum)",
+    "author": "Dr. Stephen J. Wellum",
+    "cat": "theology",
+    "sub": "Protestant & Reformed Theology",
+    "rel": "high",
+    "price": "$38.60",
+    "amazonUrl": "https://www.amazon.com/s?k=Systematic+Theology+Vol.+1+%28Wellum%29+Dr.+Stephen+J.+Wellum"
+  },
+  {
+    "id": 147,
+    "title": "Moral Reflections on the Book of Job Vol. 1",
+    "author": "Gregory the Great",
+    "cat": "theology",
+    "sub": "Patristics & Church Fathers",
+    "rel": "low",
+    "price": "$25.27",
+    "amazonUrl": "https://www.amazon.com/s?k=Moral+Reflections+on+the+Book+of+Job+Vol.+1+Gregory+the+Great"
+  },
+  {
+    "id": 148,
+    "title": "Heidegger, Neoplatonism, and the History of Being",
+    "author": "James Filler",
+    "cat": "philosophy",
+    "sub": "Modern & Contemporary Philosophy",
+    "rel": "high",
+    "price": "$111.91",
+    "amazonUrl": "https://www.amazon.com/s?k=Heidegger%2C+Neoplatonism%2C+and+the+History+of+Being+James+Filler"
+  },
+  {
+    "id": 149,
+    "title": "The Reformation as Renewal",
+    "author": "Matthew Barrett, Carl Trueman",
+    "cat": "theology",
+    "sub": "Protestant & Reformed Theology",
+    "rel": "high",
+    "price": "$37.56",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Reformation+as+Renewal+Matthew+Barrett%2C+Carl+Trueman"
+  },
+  {
+    "id": 150,
+    "title": "Systematic Theology (Grudem)",
+    "author": "Wayne A. Grudem",
+    "cat": "theology",
+    "sub": "Protestant & Reformed Theology",
+    "rel": "high",
+    "price": "$38.89",
+    "amazonUrl": "https://www.amazon.com/s?k=Systematic+Theology+%28Grudem%29+Wayne+A.+Grudem"
+  },
+  {
+    "id": 151,
+    "title": "Gregory Palamas: The Triads",
+    "author": "Gregory Palamas",
+    "cat": "theology",
+    "sub": "Patristics & Church Fathers",
+    "rel": "high",
+    "price": "$23.25",
+    "amazonUrl": "https://www.amazon.com/s?k=Gregory+Palamas%3A+The+Triads+Gregory+Palamas"
+  },
+  {
+    "id": 152,
+    "title": "Fear and Trembling",
+    "author": "S\u00f8ren Kierkegaard",
+    "cat": "philosophy",
+    "sub": "Existentialism & Phenomenology",
+    "rel": "high",
+    "price": "$11.28",
+    "amazonUrl": "https://www.amazon.com/s?k=Fear+and+Trembling+S%C3%B8ren+Kierkegaard"
+  },
+  {
+    "id": 153,
+    "title": "The Gospel of Sufferings",
+    "author": "S\u00f8ren Kierkegaard",
+    "cat": "philosophy",
+    "sub": "Existentialism & Phenomenology",
+    "rel": "high",
+    "price": "\u2013",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Gospel+of+Sufferings+S%C3%B8ren+Kierkegaard"
+  },
+  {
+    "id": 154,
+    "title": "Maximus the Confessor: Selected Writings",
+    "author": "Maximus the Confessor",
+    "cat": "theology",
+    "sub": "Patristics & Church Fathers",
+    "rel": "high",
+    "price": "$29.95",
+    "amazonUrl": "https://www.amazon.com/s?k=Maximus+the+Confessor%3A+Selected+Writings+Maximus+the+Confessor"
+  },
+  {
+    "id": 155,
+    "title": "Flash of the Spirit",
+    "author": "Robert Farris Thompson",
+    "cat": "africa",
+    "sub": "African Philosophy",
+    "rel": "high",
+    "price": "$13.66",
+    "amazonUrl": "https://www.amazon.com/s?k=Flash+of+the+Spirit+Robert+Farris+Thompson"
+  },
+  {
+    "id": 156,
+    "title": "Institutes of the Christian Religion",
+    "author": "John Calvin",
+    "cat": "theology",
+    "sub": "Protestant & Reformed Theology",
+    "rel": "high",
+    "price": "$24.97",
+    "amazonUrl": "https://www.amazon.com/s?k=Institutes+of+the+Christian+Religion+John+Calvin"
+  },
+  {
+    "id": 157,
+    "title": "The Invention of Africa",
+    "author": "V. Y. Mudimbe",
+    "cat": "africa",
+    "sub": "African Philosophy",
+    "rel": "high",
+    "price": "$24.00",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Invention+of+Africa+V.+Y.+Mudimbe"
+  },
+  {
+    "id": 158,
+    "title": "The Wretched of the Earth",
+    "author": "Frantz Fanon",
+    "cat": "africa",
+    "sub": "African History & Politics",
+    "rel": "high",
+    "price": "$12.97",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Wretched+of+the+Earth+Frantz+Fanon"
+  },
+  {
+    "id": 159,
+    "title": "Black Skin, White Masks",
+    "author": "Frantz Fanon",
+    "cat": "africa",
+    "sub": "African History & Politics",
+    "rel": "high",
+    "price": "$11.39",
+    "amazonUrl": "https://www.amazon.com/s?k=Black+Skin%2C+White+Masks+Frantz+Fanon"
+  },
+  {
+    "id": 160,
+    "title": "The Black Jacobins",
+    "author": "C.L.R. James",
+    "cat": "africa",
+    "sub": "African History & Politics",
+    "rel": "high",
+    "price": "$16.24",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Black+Jacobins+C.L.R.+James"
+  },
+  {
+    "id": 161,
+    "title": "Metaphors We Live By",
+    "author": "George Lakoff, Mark Johnson",
+    "cat": "philosophy",
+    "sub": "Existentialism & Phenomenology",
+    "rel": "high",
+    "price": "$19.00",
+    "amazonUrl": "https://www.amazon.com/s?k=Metaphors+We+Live+By+George+Lakoff%2C+Mark+Johnson"
+  },
+  {
+    "id": 162,
+    "title": "Stories Are Weapons",
+    "author": "Annalee Newitz",
+    "cat": "media",
+    "sub": "Media Literacy & Manipulation",
+    "rel": "high",
+    "price": "$17.35",
+    "amazonUrl": "https://www.amazon.com/s?k=Stories+Are+Weapons+Annalee+Newitz"
+  },
+  {
+    "id": 163,
+    "title": "Purple Hibiscus",
+    "author": "Chimamanda Ngozi Adichie",
+    "cat": "fiction",
+    "sub": "African & World Literature",
+    "rel": "high",
+    "price": "$8.35",
+    "amazonUrl": "https://www.amazon.com/s?k=Purple+Hibiscus+Chimamanda+Ngozi+Adichie"
+  },
+  {
+    "id": 164,
+    "title": "Manufacturing Consent",
+    "author": "Herman, Chomsky",
+    "cat": "media",
+    "sub": "Media Literacy & Manipulation",
+    "rel": "high",
+    "price": "$17.48",
+    "amazonUrl": "https://www.amazon.com/s?k=Manufacturing+Consent+Herman%2C+Chomsky"
+  },
+  {
+    "id": 165,
+    "title": "Design Patterns (Gang of Four)",
+    "author": "Gamma, Helm",
+    "cat": "tech",
+    "sub": "Programming & Algorithms",
+    "rel": "high",
+    "price": "$33.61",
+    "amazonUrl": "https://www.amazon.com/s?k=Design+Patterns+%28Gang+of+Four%29+Gamma%2C+Helm"
+  },
+  {
+    "id": 166,
+    "title": "Refactoring (2nd Ed)",
+    "author": "Martin Fowler",
+    "cat": "tech",
+    "sub": "Programming & Algorithms",
+    "rel": "high",
+    "price": "$49.09",
+    "amazonUrl": "https://www.amazon.com/s?k=Refactoring+%282nd+Ed%29+Martin+Fowler"
+  },
+  {
+    "id": 168,
+    "title": "The Journey of the Mind to God",
+    "author": "Bonaventure",
+    "cat": "theology",
+    "sub": "Catholic & Broad Christian Mysticism",
+    "rel": "high",
+    "price": "$14.00",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Journey+of+the+Mind+to+God+Bonaventure"
+  },
+  {
+    "id": 171,
+    "title": "Black against Empire",
+    "author": "Joshua Bloom",
+    "cat": "africa",
+    "sub": "African History & Politics",
+    "rel": "high",
+    "price": "$27.61",
+    "amazonUrl": "https://www.amazon.com/s?k=Black+against+Empire+Joshua+Bloom"
+  },
+  {
+    "id": 172,
+    "title": "The Death of Death in the Death of Christ",
+    "author": "John Owen",
+    "cat": "theology",
+    "sub": "Protestant & Reformed Theology",
+    "rel": "high",
+    "price": "$19.00",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Death+of+Death+in+the+Death+of+Christ+John+Owen"
+  },
+  {
+    "id": 173,
+    "title": "The Resurrection of Jesus",
+    "author": "Dale C. Allison Jr.",
+    "cat": "theology",
+    "sub": "NT Wright & Key Scholars",
+    "rel": "high",
+    "price": "$54.95",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Resurrection+of+Jesus+Dale+C.+Allison+Jr."
+  },
+  {
+    "id": 174,
+    "title": "The Count of Monte Cristo",
+    "author": "Alexandre Dumas",
+    "cat": "fiction",
+    "sub": "Russian & European Classics",
+    "rel": "high",
+    "price": "\u2013",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Count+of+Monte+Cristo+Alexandre+Dumas"
+  },
+  {
+    "id": 175,
+    "title": "The Price of Tomorrow",
+    "author": "Jeff Booth",
+    "cat": "finance",
+    "sub": "Personal Finance & Wealth",
+    "rel": "high",
+    "price": "$15.98",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Price+of+Tomorrow+Jeff+Booth"
+  },
+  {
+    "id": 176,
+    "title": "The Bible with Sources Revealed",
+    "author": "Richard Elliott Friedman",
+    "cat": "theology",
+    "sub": "Biblical Studies & Hermeneutics",
+    "rel": "med",
+    "price": "$16.46",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Bible+with+Sources+Revealed+Richard+Elliott+Friedman"
+  },
+  {
+    "id": 177,
+    "title": "The Mysticism of Paul the Apostle",
+    "author": "Albert Schweitzer",
+    "cat": "theology",
+    "sub": "NT Wright & Key Scholars",
+    "rel": "high",
+    "price": "$27.74",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Mysticism+of+Paul+the+Apostle+Albert+Schweitzer"
+  },
+  {
+    "id": 178,
+    "title": "A Book of Hours",
+    "author": "Thomas Merton",
+    "cat": "theology",
+    "sub": "Catholic & Broad Christian Mysticism",
+    "rel": "med",
+    "price": "$9.44",
+    "amazonUrl": "https://www.amazon.com/s?k=A+Book+of+Hours+Thomas+Merton"
+  },
+  {
+    "id": 179,
+    "title": "The Cloud of Unknowing",
+    "author": "Anonymous",
+    "cat": "theology",
+    "sub": "Catholic & Broad Christian Mysticism",
+    "rel": "high",
+    "price": "$10.99",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Cloud+of+Unknowing+Anonymous"
+  },
+  {
+    "id": 180,
+    "title": "On The Shortness Of Life",
+    "author": "Seneca",
+    "cat": "philosophy",
+    "sub": "Existentialism & Phenomenology",
+    "rel": "high",
+    "price": "$4.99",
+    "amazonUrl": "https://www.amazon.com/s?k=On+The+Shortness+Of+Life+Seneca"
+  },
+  {
+    "id": 181,
+    "title": "Letters from a Stoic",
+    "author": "Seneca",
+    "cat": "philosophy",
+    "sub": "Existentialism & Phenomenology",
+    "rel": "high",
+    "price": "$9.99",
+    "amazonUrl": "https://www.amazon.com/s?k=Letters+from+a+Stoic+Seneca"
+  },
+  {
+    "id": 182,
+    "title": "Gender",
+    "author": "Ivan Illich",
+    "cat": "history",
+    "sub": "Pathology of Modern Society",
+    "rel": "high",
+    "price": "\u2013",
+    "amazonUrl": "https://www.amazon.com/s?k=Gender+Ivan+Illich"
+  },
+  {
+    "id": 183,
+    "title": "Limits to Medicine: Medical Nemesis",
+    "author": "Ivan Illich",
+    "cat": "history",
+    "sub": "Pathology of Modern Society",
+    "rel": "high",
+    "price": "$14.99",
+    "amazonUrl": "https://www.amazon.com/s?k=Limits+to+Medicine%3A+Medical+Nemesis+Ivan+Illich"
+  },
+  {
+    "id": 184,
+    "title": "The Case for Jesus",
+    "author": "Brant Pitre",
+    "cat": "theology",
+    "sub": "NT Wright & Key Scholars",
+    "rel": "med",
+    "price": "$14.10",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Case+for+Jesus+Brant+Pitre"
+  },
+  {
+    "id": 185,
+    "title": "An Introduction to the Devout Life",
+    "author": "Francis de Sales",
+    "cat": "theology",
+    "sub": "Catholic & Broad Christian Mysticism",
+    "rel": "high",
+    "price": "$14.95",
+    "amazonUrl": "https://www.amazon.com/s?k=An+Introduction+to+the+Devout+Life+Francis+de+Sales"
+  },
+  {
+    "id": 187,
+    "title": "The Bondage of the Will",
+    "author": "Martin Luther",
+    "cat": "theology",
+    "sub": "Protestant & Reformed Theology",
+    "rel": "high",
+    "price": "$23.73",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Bondage+of+the+Will+Martin+Luther"
+  },
+  {
+    "id": 188,
+    "title": "Psalms 1-72 (Kidner)",
+    "author": "Derek Kidner",
+    "cat": "theology",
+    "sub": "Biblical Studies & Hermeneutics",
+    "rel": "high",
+    "price": "$16.99",
+    "amazonUrl": "https://www.amazon.com/s?k=Psalms+1-72+%28Kidner%29+Derek+Kidner"
+  },
+  {
+    "id": 189,
+    "title": "Psalms 73-150 (Kidner)",
+    "author": "Derek Kidner",
+    "cat": "theology",
+    "sub": "Biblical Studies & Hermeneutics",
+    "rel": "high",
+    "price": "$13.99",
+    "amazonUrl": "https://www.amazon.com/s?k=Psalms+73-150+%28Kidner%29+Derek+Kidner"
+  },
+  {
+    "id": 190,
+    "title": "Church Dogmatics",
+    "author": "Karl Barth",
+    "cat": "theology",
+    "sub": "Protestant & Reformed Theology",
+    "rel": "high",
+    "price": "$33.97",
+    "amazonUrl": "https://www.amazon.com/s?k=Church+Dogmatics+Karl+Barth"
+  },
+  {
+    "id": 191,
+    "title": "The Mortification of Sin",
+    "author": "John Owen",
+    "cat": "theology",
+    "sub": "Protestant & Reformed Theology",
+    "rel": "high",
+    "price": "$10.00",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Mortification+of+Sin+John+Owen"
+  },
+  {
+    "id": 192,
+    "title": "A. W. Tozer: Three Spiritual Classics",
+    "author": "A W Tozer",
+    "cat": "theology",
+    "sub": "Contemporary Christian Living",
+    "rel": "high",
+    "price": "$15.39",
+    "amazonUrl": "https://www.amazon.com/s?k=A.+W.+Tozer%3A+Three+Spiritual+Classics+A+W+Tozer"
+  },
+  {
+    "id": 193,
+    "title": "The Sickness unto Death",
+    "author": "S\u00f8ren Kierkegaard",
+    "cat": "philosophy",
+    "sub": "Existentialism & Phenomenology",
+    "rel": "high",
+    "price": "$17.00",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Sickness+unto+Death+S%C3%B8ren+Kierkegaard"
+  },
+  {
+    "id": 194,
+    "title": "Crime and Punishment",
+    "author": "Fyodor Dostoevsky",
+    "cat": "fiction",
+    "sub": "Russian & European Classics",
+    "rel": "high",
+    "price": "$10.47",
+    "amazonUrl": "https://www.amazon.com/s?k=Crime+and+Punishment+Fyodor+Dostoevsky"
+  },
+  {
+    "id": 195,
+    "title": "The Everlasting Man",
+    "author": "G. K. Chesterton",
+    "cat": "philosophy",
+    "sub": "C.S. Lewis & Christian Apologetics",
+    "rel": "high",
+    "price": "$9.99",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Everlasting+Man+G.+K.+Chesterton"
+  },
+  {
+    "id": 196,
+    "title": "The Autobiography of George Muller",
+    "author": "George Muller",
+    "cat": "theology",
+    "sub": "Catholic & Broad Christian Mysticism",
+    "rel": "med",
+    "price": "$5.56",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Autobiography+of+George+Muller+George+Muller"
+  },
+  {
+    "id": 197,
+    "title": "The Living God Systematic Theology Vol. 1",
+    "author": "Thomas C. Oden",
+    "cat": "theology",
+    "sub": "Protestant & Reformed Theology",
+    "rel": "high",
+    "price": "$39.90",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Living+God+Systematic+Theology+Vol.+1+Thomas+C.+Oden"
+  },
+  {
+    "id": 198,
+    "title": "The Christian Theology Reader",
+    "author": "Alister E. McGrath",
+    "cat": "theology",
+    "sub": "Protestant & Reformed Theology",
+    "rel": "high",
+    "price": "$62.00",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Christian+Theology+Reader+Alister+E.+McGrath"
+  },
+  {
+    "id": 199,
+    "title": "Pathogenesis: A History of the World in Eight Plagues",
+    "author": "Jonathan Kennedy",
+    "cat": "history",
+    "sub": "Pathology of Modern Society",
+    "rel": "med",
+    "price": "$16.38",
+    "amazonUrl": "https://www.amazon.com/s?k=Pathogenesis%3A+A+History+of+the+World+in+Eight+Plagues+Jonathan+Kennedy"
+  },
+  {
+    "id": 200,
+    "title": "Frederick Douglass: Prophet of Freedom",
+    "author": "David W. Blight",
+    "cat": "africa",
+    "sub": "African American History & Voices",
+    "rel": "high",
+    "price": "$14.17",
+    "amazonUrl": "https://www.amazon.com/s?k=Frederick+Douglass%3A+Prophet+of+Freedom+David+W.+Blight"
+  },
+  {
+    "id": 201,
+    "title": "Infinite Jest",
+    "author": "David Foster Wallace",
+    "cat": "fiction",
+    "sub": "Literary Canon & Essays",
+    "rel": "high",
+    "price": "\u2013",
+    "amazonUrl": "https://www.amazon.com/s?k=Infinite+Jest+David+Foster+Wallace"
+  },
+  {
+    "id": 202,
+    "title": "The Personal Memoirs of Ulysses S. Grant",
+    "author": "Ulysses S. Grant",
+    "cat": "history",
+    "sub": "American History",
+    "rel": "high",
+    "price": "$21.44",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Personal+Memoirs+of+Ulysses+S.+Grant+Ulysses+S.+Grant"
+  },
+  {
+    "id": 203,
+    "title": "Structure and Interpretation of Computer Programs (2nd Ed)",
+    "author": "Abelson, Sussman",
+    "cat": "tech",
+    "sub": "Programming & Algorithms",
+    "rel": "high",
+    "price": "$48.08",
+    "amazonUrl": "https://www.amazon.com/s?k=Structure+and+Interpretation+of+Computer+Programs+%282nd+Ed%29+Abelson%2C+Sussman"
+  },
+  {
+    "id": 204,
+    "title": "Designing Data-Intensive Applications",
+    "author": "Martin Kleppmann",
+    "cat": "tech",
+    "sub": "Systems & Architecture",
+    "rel": "high",
+    "price": "$59.99",
+    "amazonUrl": "https://www.amazon.com/s?k=Designing+Data-Intensive+Applications+Martin+Kleppmann"
+  },
+  {
+    "id": 205,
+    "title": "System Design Interview Vol. 2",
+    "author": "Alex Xu, Sahn Lam",
+    "cat": "tech",
+    "sub": "Systems & Architecture",
+    "rel": "high",
+    "price": "$40.00",
+    "amazonUrl": "https://www.amazon.com/s?k=System+Design+Interview+Vol.+2+Alex+Xu%2C+Sahn+Lam"
+  },
+  {
+    "id": 206,
+    "title": "SICP: JavaScript Edition",
+    "author": "Henz, Wrigstad",
+    "cat": "tech",
+    "sub": "Programming & Algorithms",
+    "rel": "high",
+    "price": "$74.00",
+    "amazonUrl": "https://www.amazon.com/s?k=SICP%3A+JavaScript+Edition+Henz%2C+Wrigstad"
+  },
+  {
+    "id": 207,
+    "title": "Trinitarian Faith",
+    "author": "Thomas F. Torrance",
+    "cat": "theology",
+    "sub": "Protestant & Reformed Theology",
+    "rel": "high",
+    "price": "$39.95",
+    "amazonUrl": "https://www.amazon.com/s?k=Trinitarian+Faith+Thomas+F.+Torrance"
+  },
+  {
+    "id": 208,
+    "title": "Space, Time and Resurrection",
+    "author": "Thomas F. Torrance",
+    "cat": "theology",
+    "sub": "Protestant & Reformed Theology",
+    "rel": "high",
+    "price": "$36.95",
+    "amazonUrl": "https://www.amazon.com/s?k=Space%2C+Time+and+Resurrection+Thomas+F.+Torrance"
+  },
+  {
+    "id": 209,
+    "title": "Incarnation: The Person and Life of Christ",
+    "author": "Thomas F. Torrance",
+    "cat": "theology",
+    "sub": "Protestant & Reformed Theology",
+    "rel": "high",
+    "price": "$33.31",
+    "amazonUrl": "https://www.amazon.com/s?k=Incarnation%3A+The+Person+and+Life+of+Christ+Thomas+F.+Torrance"
+  },
+  {
+    "id": 210,
+    "title": "Social Justice Fallacies",
+    "author": "Thomas Sowell",
+    "cat": "media",
+    "sub": "Rhetoric, Psychology & Persuasion",
+    "rel": "med",
+    "price": "$14.03",
+    "amazonUrl": "https://www.amazon.com/s?k=Social+Justice+Fallacies+Thomas+Sowell"
+  },
+  {
+    "id": 211,
+    "title": "The Unseen Realm",
+    "author": "Michael S. Heiser",
+    "cat": "theology",
+    "sub": "Biblical Studies & Hermeneutics",
+    "rel": "high",
+    "price": "$24.98",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Unseen+Realm+Michael+S.+Heiser"
+  },
+  {
+    "id": 212,
+    "title": "Operating Systems: Three Easy Pieces",
+    "author": "Arpaci-Dusseau",
+    "cat": "tech",
+    "sub": "Systems & Architecture",
+    "rel": "high",
+    "price": "$28.27",
+    "amazonUrl": "https://www.amazon.com/s?k=Operating+Systems%3A+Three+Easy+Pieces+Arpaci-Dusseau"
+  },
+  {
+    "id": 213,
+    "title": "The TCP/IP Guide",
+    "author": "Charles M. Kozierok",
+    "cat": "tech",
+    "sub": "Systems & Architecture",
+    "rel": "high",
+    "price": "$79.65",
+    "amazonUrl": "https://www.amazon.com/s?k=The+TCP%2FIP+Guide+Charles+M.+Kozierok"
+  },
+  {
+    "id": 214,
+    "title": "TCP/IP Illustrated Vol. 1",
+    "author": "Fall, Stevens",
+    "cat": "tech",
+    "sub": "Systems & Architecture",
+    "rel": "high",
+    "price": "$69.99",
+    "amazonUrl": "https://www.amazon.com/s?k=TCP%2FIP+Illustrated+Vol.+1+Fall%2C+Stevens"
+  },
+  {
+    "id": 215,
+    "title": "The StatQuest Illustrated Guide To Machine Learning",
+    "author": "Josh Starmer",
+    "cat": "media",
+    "sub": "Technology & AI",
+    "rel": "high",
+    "price": "$25.34",
+    "amazonUrl": "https://www.amazon.com/s?k=The+StatQuest+Illustrated+Guide+To+Machine+Learning+Josh+Starmer"
+  },
+  {
+    "id": 216,
+    "title": "Data Science from Scratch",
+    "author": "Joel Grus",
+    "cat": "media",
+    "sub": "Technology & AI",
+    "rel": "high",
+    "price": "$44.65",
+    "amazonUrl": "https://www.amazon.com/s?k=Data+Science+from+Scratch+Joel+Grus"
+  },
+  {
+    "id": 217,
+    "title": "The Remains of the Day",
+    "author": "Kazuo Ishiguro",
+    "cat": "fiction",
+    "sub": "Russian & European Classics",
+    "rel": "high",
+    "price": "$9.50",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Remains+of+the+Day+Kazuo+Ishiguro"
+  },
+  {
+    "id": 218,
+    "title": "The Rage of Dragons",
+    "author": "Evan Winter",
+    "cat": "fiction",
+    "sub": "African & World Literature",
+    "rel": "med",
+    "price": "$13.29",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Rage+of+Dragons+Evan+Winter"
+  },
+  {
+    "id": 219,
+    "title": "Kerry James Marshall: Mastry",
+    "author": "Ian Alteveer",
+    "cat": "africa",
+    "sub": "African American History & Voices",
+    "rel": "med",
+    "price": "$35.99",
+    "amazonUrl": "https://www.amazon.com/s?k=Kerry+James+Marshall%3A+Mastry+Ian+Alteveer"
+  },
+  {
+    "id": 220,
+    "title": "Confessions of an Economic Hit Man",
+    "author": "John Perkins",
+    "cat": "africa",
+    "sub": "African History & Politics",
+    "rel": "high",
+    "price": "$16.49",
+    "amazonUrl": "https://www.amazon.com/s?k=Confessions+of+an+Economic+Hit+Man+John+Perkins"
+  },
+  {
+    "id": 221,
+    "title": "The Invention of the Jewish People",
+    "author": "Shlomo Sand",
+    "cat": "history",
+    "sub": "Jewish History & Nationalism",
+    "rel": "high",
+    "price": "$16.10",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Invention+of+the+Jewish+People+Shlomo+Sand"
+  },
+  {
+    "id": 222,
+    "title": "The Invention of the Land of Israel",
+    "author": "Shlomo Sand",
+    "cat": "history",
+    "sub": "Jewish History & Nationalism",
+    "rel": "high",
+    "price": "$27.49",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Invention+of+the+Land+of+Israel+Shlomo+Sand"
+  },
+  {
+    "id": 223,
+    "title": "Gaza: An Inquest into Its Martyrdom",
+    "author": "Norman Finkelstein",
+    "cat": "history",
+    "sub": "Jewish History & Nationalism",
+    "rel": "med",
+    "price": "$20.48",
+    "amazonUrl": "https://www.amazon.com/s?k=Gaza%3A+An+Inquest+into+Its+Martyrdom+Norman+Finkelstein"
+  },
+  {
+    "id": 224,
+    "title": "The Holocaust Industry",
+    "author": "Norman G. Finkelstein",
+    "cat": "history",
+    "sub": "Jewish History & Nationalism",
+    "rel": "med",
+    "price": "$18.01",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Holocaust+Industry+Norman+G.+Finkelstein"
+  },
+  {
+    "id": 225,
+    "title": "The Autobiography of Emperor Haile Sellassie I",
+    "author": "Haile I. Sellassie",
+    "cat": "africa",
+    "sub": "African Diaspora Spirituality",
+    "rel": "high",
+    "price": "$12.95",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Autobiography+of+Emperor+Haile+Sellassie+I+Haile+I.+Sellassie"
+  },
+  {
+    "id": 226,
+    "title": "Parting Gifts of Empire",
+    "author": "Esmat Elhalaby",
+    "cat": "africa",
+    "sub": "African History & Politics",
+    "rel": "med",
+    "price": "$29.95",
+    "amazonUrl": "https://www.amazon.com/s?k=Parting+Gifts+of+Empire+Esmat+Elhalaby"
+  },
+  {
+    "id": 227,
+    "title": "The Wretched of the Earth",
+    "author": "Frantz Fanon",
+    "cat": "africa",
+    "sub": "African History & Politics",
+    "rel": "high",
+    "price": "$12.97",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Wretched+of+the+Earth+Frantz+Fanon"
+  },
+  {
+    "id": 228,
+    "title": "Black Magic: African American Conjuring Tradition",
+    "author": "Yvonne Chireau",
+    "cat": "africa",
+    "sub": "African Philosophy",
+    "rel": "med",
+    "price": "$30.95",
+    "amazonUrl": "https://www.amazon.com/s?k=Black+Magic%3A+African+American+Conjuring+Tradition+Yvonne+Chireau"
+  },
+  {
+    "id": 229,
+    "title": "The Black Jacobins",
+    "author": "C.L.R. James",
+    "cat": "africa",
+    "sub": "African History & Politics",
+    "rel": "high",
+    "price": "$16.24",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Black+Jacobins+C.L.R.+James"
+  },
+  {
+    "id": 230,
+    "title": "Purple Hibiscus",
+    "author": "Chimamanda Ngozi Adichie",
+    "cat": "fiction",
+    "sub": "African & World Literature",
+    "rel": "high",
+    "price": "$8.35",
+    "amazonUrl": "https://www.amazon.com/s?k=Purple+Hibiscus+Chimamanda+Ngozi+Adichie"
+  },
+  {
+    "id": 231,
+    "title": "Toni Morrison Box Set",
+    "author": "Toni Morrison",
+    "cat": "fiction",
+    "sub": "African & World Literature",
+    "rel": "high",
+    "price": "$25.00",
+    "amazonUrl": "https://www.amazon.com/s?k=Toni+Morrison+Box+Set+Toni+Morrison"
+  },
+  {
+    "id": 232,
+    "title": "Sula",
+    "author": "Toni Morrison",
+    "cat": "fiction",
+    "sub": "African & World Literature",
+    "rel": "high",
+    "price": "$9.45",
+    "amazonUrl": "https://www.amazon.com/s?k=Sula+Toni+Morrison"
+  },
+  {
+    "id": 233,
+    "title": "The First Seven Ecumenical Councils",
+    "author": "Leo D. Davis SJ",
+    "cat": "theology",
+    "sub": "NT Wright & Key Scholars",
+    "rel": "high",
+    "price": "$20.49",
+    "amazonUrl": "https://www.amazon.com/s?k=The+First+Seven+Ecumenical+Councils+Leo+D.+Davis+SJ"
+  },
+  {
+    "id": 234,
+    "title": "Here I Stand: A Life of Martin Luther",
+    "author": "Roland H. Bainton",
+    "cat": "theology",
+    "sub": "Protestant & Reformed Theology",
+    "rel": "high",
+    "price": "$12.72",
+    "amazonUrl": "https://www.amazon.com/s?k=Here+I+Stand%3A+A+Life+of+Martin+Luther+Roland+H.+Bainton"
+  },
+  {
+    "id": 235,
+    "title": "Build a Large Language Model (From Scratch)",
+    "author": "Sebastian Raschka",
+    "cat": "tech",
+    "sub": "Programming & Algorithms",
+    "rel": "high",
+    "price": "$49.24",
+    "amazonUrl": "https://www.amazon.com/s?k=Build+a+Large+Language+Model+%28From+Scratch%29+Sebastian+Raschka"
+  },
+  {
+    "id": 236,
+    "title": "Computer Systems: A Programmer's Perspective",
+    "author": "Bryant, O'Hallaron",
+    "cat": "tech",
+    "sub": "Systems & Architecture",
+    "rel": "high",
+    "price": "$39.60",
+    "amazonUrl": "https://www.amazon.com/s?k=Computer+Systems%3A+A+Programmer%27s+Perspective+Bryant%2C+O%27Hallaron"
+  },
+  {
+    "id": 237,
+    "title": "The Sickness unto Death",
+    "author": "S\u00f8ren Kierkegaard",
+    "cat": "philosophy",
+    "sub": "Existentialism & Phenomenology",
+    "rel": "high",
+    "price": "$17.00",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Sickness+unto+Death+S%C3%B8ren+Kierkegaard"
+  },
+  {
+    "id": 238,
+    "title": "The Brothers Karamazov (Bicentennial)",
+    "author": "Fyodor Dostoevsky",
+    "cat": "fiction",
+    "sub": "Russian & European Classics",
+    "rel": "high",
+    "price": "$11.70",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Brothers+Karamazov+%28Bicentennial%29+Fyodor+Dostoevsky"
+  },
+  {
+    "id": 239,
+    "title": "The Dream of a Ridiculous Man",
+    "author": "Fyodor Dostoevsky",
+    "cat": "fiction",
+    "sub": "Russian & European Classics",
+    "rel": "med",
+    "price": "$12.99",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Dream+of+a+Ridiculous+Man+Fyodor+Dostoevsky"
+  },
+  {
+    "id": 240,
+    "title": "The Brothers Karamazov (McDuff)",
+    "author": "Fyodor Dostoevsky",
+    "cat": "fiction",
+    "sub": "Russian & European Classics",
+    "rel": "high",
+    "price": "$15.84",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Brothers+Karamazov+%28McDuff%29+Fyodor+Dostoevsky"
+  },
+  {
+    "id": 241,
+    "title": "Precolonial Black Africa",
+    "author": "Cheikh Anta Diop",
+    "cat": "africa",
+    "sub": "African History & Politics",
+    "rel": "high",
+    "price": "$16.95",
+    "amazonUrl": "https://www.amazon.com/s?k=Precolonial+Black+Africa+Cheikh+Anta+Diop"
+  },
+  {
+    "id": 242,
+    "title": "The Classic Midrash",
+    "author": "Reuven Hammer",
+    "cat": "theology",
+    "sub": "Biblical Studies & Hermeneutics",
+    "rel": "med",
+    "price": "$32.57",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Classic+Midrash+Reuven+Hammer"
+  },
+  {
+    "id": 243,
+    "title": "Ecce Homo",
+    "author": "Friedrich Nietzsche",
+    "cat": "philosophy",
+    "sub": "Modern & Contemporary Philosophy",
+    "rel": "high",
+    "price": "$4.99",
+    "amazonUrl": "https://www.amazon.com/s?k=Ecce+Homo+Friedrich+Nietzsche"
+  },
+  {
+    "id": 244,
+    "title": "Thus Spoke Zarathustra",
+    "author": "Friedrich Nietzsche",
+    "cat": "philosophy",
+    "sub": "Modern & Contemporary Philosophy",
+    "rel": "high",
+    "price": "$14.91",
+    "amazonUrl": "https://www.amazon.com/s?k=Thus+Spoke+Zarathustra+Friedrich+Nietzsche"
+  },
+  {
+    "id": 245,
+    "title": "Know Thyself",
+    "author": "Saint Nektarios Kefalas",
+    "cat": "theology",
+    "sub": "Orthodox Spirituality",
+    "rel": "med",
+    "price": "$29.95",
+    "amazonUrl": "https://www.amazon.com/s?k=Know+Thyself+Saint+Nektarios+Kefalas"
+  },
+  {
+    "id": 246,
+    "title": "The Philokalia Vol. 1",
+    "author": "G.E.H. Palmer",
+    "cat": "theology",
+    "sub": "Orthodox Spirituality",
+    "rel": "high",
+    "price": "$14.00",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Philokalia+Vol.+1+G.E.H.+Palmer"
+  },
+  {
+    "id": 247,
+    "title": "The Essential Writings of Christian Mysticism",
+    "author": "Bernard McGinn",
+    "cat": "theology",
+    "sub": "Catholic & Broad Christian Mysticism",
+    "rel": "high",
+    "price": "$13.99",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Essential+Writings+of+Christian+Mysticism+Bernard+McGinn"
+  },
+  {
+    "id": 248,
+    "title": "Small Steps Into the Kingdom",
+    "author": "Father Spyridon Bailey",
+    "cat": "theology",
+    "sub": "Orthodox Spirituality",
+    "rel": "med",
+    "price": "$15.25",
+    "amazonUrl": "https://www.amazon.com/s?k=Small+Steps+Into+the+Kingdom+Father+Spyridon+Bailey"
+  },
+  {
+    "id": 249,
+    "title": "A Vanished World",
+    "author": "Chris Lowney",
+    "cat": "history",
+    "sub": "Interfaith & Comparative Religion",
+    "rel": "med",
+    "price": "$19.00",
+    "amazonUrl": "https://www.amazon.com/s?k=A+Vanished+World+Chris+Lowney"
+  },
+  {
+    "id": 250,
+    "title": "God's Revelation to the Human Heart",
+    "author": "Fr. Seraphim Rose",
+    "cat": "theology",
+    "sub": "Orthodox Spirituality",
+    "rel": "med",
+    "price": "$6.00",
+    "amazonUrl": "https://www.amazon.com/s?k=God%27s+Revelation+to+the+Human+Heart+Fr.+Seraphim+Rose"
+  },
+  {
+    "id": 251,
+    "title": "Messiah in the Feasts of Israel",
+    "author": "Sam Nadler",
+    "cat": "theology",
+    "sub": "NT Wright & Key Scholars",
+    "rel": "med",
+    "price": "$13.97",
+    "amazonUrl": "https://www.amazon.com/s?k=Messiah+in+the+Feasts+of+Israel+Sam+Nadler"
+  },
+  {
+    "id": 252,
+    "title": "African Philosophy (Obenga)",
+    "author": "Theophile Obenga",
+    "cat": "africa",
+    "sub": "African Philosophy",
+    "rel": "high",
+    "price": "$15.00",
+    "amazonUrl": "https://www.amazon.com/s?k=African+Philosophy+%28Obenga%29+Theophile+Obenga"
+  },
+  {
+    "id": 253,
+    "title": "Pearls of Wisdom from Rabbi Yehonatan Eybeshitz",
+    "author": "Rabbi Yehonatan Eybeshitz",
+    "cat": "history",
+    "sub": "Jewish History & Nationalism",
+    "rel": "med",
+    "price": "$24.37",
+    "amazonUrl": "https://www.amazon.com/s?k=Pearls+of+Wisdom+from+Rabbi+Yehonatan+Eybeshitz+Rabbi+Yehonatan+Eybeshitz"
+  },
+  {
+    "id": 254,
+    "title": "And the Walls Came Tumbling Down",
+    "author": "Ralph David Abernathy",
+    "cat": "africa",
+    "sub": "African American History & Voices",
+    "rel": "high",
+    "price": "\u2013",
+    "amazonUrl": "https://www.amazon.com/s?k=And+the+Walls+Came+Tumbling+Down+Ralph+David+Abernathy"
+  },
+  {
+    "id": 255,
+    "title": "Made to Stick",
+    "author": "Chip Heath, Dan Heath",
+    "cat": "media",
+    "sub": "Media Literacy & Manipulation",
+    "rel": "high",
+    "price": "$13.14",
+    "amazonUrl": "https://www.amazon.com/s?k=Made+to+Stick+Chip+Heath%2C+Dan+Heath"
+  },
+  {
+    "id": 256,
+    "title": "Fundamentals of Software Architecture",
+    "author": "Richards, Ford",
+    "cat": "tech",
+    "sub": "Systems & Architecture",
+    "rel": "high",
+    "price": "\u2013",
+    "amazonUrl": "https://www.amazon.com/s?k=Fundamentals+of+Software+Architecture+Richards%2C+Ford"
+  },
+  {
+    "id": 257,
+    "title": "40 Algorithms Every Programmer Should Know",
+    "author": "Imran Ahmad",
+    "cat": "tech",
+    "sub": "Programming & Algorithms",
+    "rel": "high",
+    "price": "$36.20",
+    "amazonUrl": "https://www.amazon.com/s?k=40+Algorithms+Every+Programmer+Should+Know+Imran+Ahmad"
+  },
+  {
+    "id": 258,
+    "title": "Black Health (Bioethics for Social Justice)",
+    "author": "Ray",
+    "cat": "africa",
+    "sub": "African American History & Voices",
+    "rel": "med",
+    "price": "$27.49",
+    "amazonUrl": "https://www.amazon.com/s?k=Black+Health+%28Bioethics+for+Social+Justice%29+Ray"
+  },
+  {
+    "id": 259,
+    "title": "The Political Determinants of Health",
+    "author": "Daniel E. Dawes",
+    "cat": "africa",
+    "sub": "African American History & Voices",
+    "rel": "med",
+    "price": "$22.15",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Political+Determinants+of+Health+Daniel+E.+Dawes"
+  },
+  {
+    "id": 260,
+    "title": "Evelyn Underhill: The Best Works",
+    "author": "Evelyn Underhill",
+    "cat": "theology",
+    "sub": "Catholic & Broad Christian Mysticism",
+    "rel": "high",
+    "price": "$19.36",
+    "amazonUrl": "https://www.amazon.com/s?k=Evelyn+Underhill%3A+The+Best+Works+Evelyn+Underhill"
+  },
+  {
+    "id": 262,
+    "title": "Introduction to the Spiritual Life",
+    "author": "Brant Pitre",
+    "cat": "theology",
+    "sub": "Catholic & Broad Christian Mysticism",
+    "rel": "med",
+    "price": "$15.35",
+    "amazonUrl": "https://www.amazon.com/s?k=Introduction+to+the+Spiritual+Life+Brant+Pitre"
+  },
+  {
+    "id": 263,
+    "title": "Theologia Germanica",
+    "author": "Anonymous",
+    "cat": "theology",
+    "sub": "Catholic & Broad Christian Mysticism",
+    "rel": "med",
+    "price": "$8.99",
+    "amazonUrl": "https://www.amazon.com/s?k=Theologia+Germanica+Anonymous"
+  },
+  {
+    "id": 264,
+    "title": "The Seven Storey Mountain",
+    "author": "Thomas Merton",
+    "cat": "theology",
+    "sub": "Catholic & Broad Christian Mysticism",
+    "rel": "high",
+    "price": "$11.66",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Seven+Storey+Mountain+Thomas+Merton"
+  },
+  {
+    "id": 265,
+    "title": "Story of a Soul",
+    "author": "Saint Therese de Lisieux",
+    "cat": "theology",
+    "sub": "Catholic & Broad Christian Mysticism",
+    "rel": "med",
+    "price": "$17.04",
+    "amazonUrl": "https://www.amazon.com/s?k=Story+of+a+Soul+Saint+Therese+de+Lisieux"
+  },
+  {
+    "id": 266,
+    "title": "What Would Jesus Eat?",
+    "author": "Don Colbert",
+    "cat": "other",
+    "sub": "Health & Food",
+    "rel": "low",
+    "price": "$10.92",
+    "amazonUrl": "https://www.amazon.com/s?k=What+Would+Jesus+Eat%3F+Don+Colbert"
+  },
+  {
+    "id": 267,
+    "title": "Rosemary Gladstar's Medicinal Herbs",
+    "author": "Rosemary Gladstar",
+    "cat": "other",
+    "sub": "Health & Food",
+    "rel": "low",
+    "price": "$11.49",
+    "amazonUrl": "https://www.amazon.com/s?k=Rosemary+Gladstar%27s+Medicinal+Herbs+Rosemary+Gladstar"
+  },
+  {
+    "id": 268,
+    "title": "Symbol Sourcebook",
+    "author": "Henry Dreyfuss",
+    "cat": "other",
+    "sub": "Miscellaneous",
+    "rel": "med",
+    "price": "$41.36",
+    "amazonUrl": "https://www.amazon.com/s?k=Symbol+Sourcebook+Henry+Dreyfuss"
+  },
+  {
+    "id": 269,
+    "title": "The Interior Design Handbook",
+    "author": "Frida Ramstedt",
+    "cat": "other",
+    "sub": "Miscellaneous",
+    "rel": "low",
+    "price": "$17.09",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Interior+Design+Handbook+Frida+Ramstedt"
+  },
+  {
+    "id": 270,
+    "title": "It Works: The Famous Little Red Book",
+    "author": "Roy Herbert Jarrett",
+    "cat": "other",
+    "sub": "Miscellaneous",
+    "rel": "low",
+    "price": "$4.00",
+    "amazonUrl": "https://www.amazon.com/s?k=It+Works%3A+The+Famous+Little+Red+Book+Roy+Herbert+Jarrett"
+  },
+  {
+    "id": 271,
+    "title": "Calling It Quits: Late-Life Divorce",
+    "author": "Deirdre Bair",
+    "cat": "other",
+    "sub": "Miscellaneous",
+    "rel": "low",
+    "price": "$10.80",
+    "amazonUrl": "https://www.amazon.com/s?k=Calling+It+Quits%3A+Late-Life+Divorce+Deirdre+Bair"
+  },
+  {
+    "id": 272,
+    "title": "CAGIE Bullet Dotted Journal Notebook",
+    "author": "CAGIE",
+    "cat": "other",
+    "sub": "Miscellaneous",
+    "rel": "low",
+    "price": "$9.99",
+    "amazonUrl": "https://www.amazon.com/s?k=CAGIE+Bullet+Dotted+Journal+Notebook+CAGIE"
+  },
+  {
+    "id": 273,
+    "title": "PROBENEX Faux Decorative Books",
+    "author": "PROBENEX",
+    "cat": "other",
+    "sub": "Miscellaneous",
+    "rel": "low",
+    "price": "$27.99",
+    "amazonUrl": "https://www.amazon.com/s?k=PROBENEX+Faux+Decorative+Books+PROBENEX"
+  },
+  {
+    "id": 274,
+    "title": "Etekcity Lantern (non-book)",
+    "author": "Etekcity",
+    "cat": "other",
+    "sub": "Miscellaneous",
+    "rel": "low",
+    "price": "$16.89",
+    "amazonUrl": "https://www.amazon.com/s?k=Etekcity+Lantern+%28non-book%29+Etekcity"
+  },
+  {
+    "id": 275,
+    "title": "The Watchmaker's Daughter",
+    "author": "Larry Loftis",
+    "cat": "theology",
+    "sub": "Catholic & Broad Christian Mysticism",
+    "rel": "low",
+    "price": "$14.53",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Watchmaker%27s+Daughter+Larry+Loftis"
+  },
+  {
+    "id": 277,
+    "title": "Patristic Witness of Georges Florovsky",
+    "author": "Georges Florovsky",
+    "cat": "theology",
+    "sub": "Patristics & Church Fathers",
+    "rel": "med",
+    "price": "$41.99",
+    "amazonUrl": "https://www.amazon.com/s?k=Patristic+Witness+of+Georges+Florovsky+Georges+Florovsky"
+  },
+  {
+    "id": 278,
+    "title": "God Has a Name",
+    "author": "John Mark Comer",
+    "cat": "theology",
+    "sub": "Contemporary Christian Living",
+    "rel": "med",
+    "price": "$12.07",
+    "amazonUrl": "https://www.amazon.com/s?k=God+Has+a+Name+John+Mark+Comer"
+  },
+  {
+    "id": 279,
+    "title": "Beyond the Salvation Wars",
+    "author": "Matthew W. Bates",
+    "cat": "theology",
+    "sub": "NT Wright & Key Scholars",
+    "rel": "high",
+    "price": "$14.00",
+    "amazonUrl": "https://www.amazon.com/s?k=Beyond+the+Salvation+Wars+Matthew+W.+Bates"
+  },
+  {
+    "id": 280,
+    "title": "Evil and the Justice of God",
+    "author": "N. T. Wright",
+    "cat": "theology",
+    "sub": "NT Wright & Key Scholars",
+    "rel": "high",
+    "price": "$12.18",
+    "amazonUrl": "https://www.amazon.com/s?k=Evil+and+the+Justice+of+God+N.+T.+Wright"
+  },
+  {
+    "id": 281,
+    "title": "Surprised by Hope",
+    "author": "N. T. Wright",
+    "cat": "theology",
+    "sub": "NT Wright & Key Scholars",
+    "rel": "high",
+    "price": "$6.16",
+    "amazonUrl": "https://www.amazon.com/s?k=Surprised+by+Hope+N.+T.+Wright"
+  },
+  {
+    "id": 282,
+    "title": "Jesus and the Victory of God",
+    "author": "N. T. Wright",
+    "cat": "theology",
+    "sub": "NT Wright & Key Scholars",
+    "rel": "high",
+    "price": "$30.09",
+    "amazonUrl": "https://www.amazon.com/s?k=Jesus+and+the+Victory+of+God+N.+T.+Wright"
+  },
+  {
+    "id": 283,
+    "title": "Paul and the Faithfulness of God",
+    "author": "N. T. Wright",
+    "cat": "theology",
+    "sub": "NT Wright & Key Scholars",
+    "rel": "high",
+    "price": "$70.55",
+    "amazonUrl": "https://www.amazon.com/s?k=Paul+and+the+Faithfulness+of+God+N.+T.+Wright"
+  },
+  {
+    "id": 284,
+    "title": "The Meaning of Jesus",
+    "author": "Marcus Borg, N. T. Wright",
+    "cat": "theology",
+    "sub": "NT Wright & Key Scholars",
+    "rel": "high",
+    "price": "$12.49",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Meaning+of+Jesus+Marcus+Borg%2C+N.+T.+Wright"
+  },
+  {
+    "id": 285,
+    "title": "40 Questions About Elders and Deacons",
+    "author": "Benjamin Merkle",
+    "cat": "theology",
+    "sub": "Biblical Studies & Hermeneutics",
+    "rel": "med",
+    "price": "$12.99",
+    "amazonUrl": "https://www.amazon.com/s?k=40+Questions+About+Elders+and+Deacons+Benjamin+Merkle"
+  },
+  {
+    "id": 286,
+    "title": "40 Questions About Christians and Biblical Law",
+    "author": "Thomas Schreiner",
+    "cat": "theology",
+    "sub": "Biblical Studies & Hermeneutics",
+    "rel": "med",
+    "price": "$21.43",
+    "amazonUrl": "https://www.amazon.com/s?k=40+Questions+About+Christians+and+Biblical+Law+Thomas+Schreiner"
+  },
+  {
+    "id": 287,
+    "title": "40 Questions About Angels, Demons, Spiritual Warfare",
+    "author": "John Gilhooly",
+    "cat": "theology",
+    "sub": "Biblical Studies & Hermeneutics",
+    "rel": "med",
+    "price": "$16.14",
+    "amazonUrl": "https://www.amazon.com/s?k=40+Questions+About+Angels%2C+Demons%2C+Spiritual+Warfare+John+Gilhooly"
+  },
+  {
+    "id": 288,
+    "title": "Understanding Biblical Law",
+    "author": "Dru Johnson",
+    "cat": "theology",
+    "sub": "Biblical Studies & Hermeneutics",
+    "rel": "med",
+    "price": "$19.99",
+    "amazonUrl": "https://www.amazon.com/s?k=Understanding+Biblical+Law+Dru+Johnson"
+  },
+  {
+    "id": 289,
+    "title": "Jesus and the Law of Moses",
+    "author": "Paul T. Sloan",
+    "cat": "theology",
+    "sub": "Biblical Studies & Hermeneutics",
+    "rel": "med",
+    "price": "$30.20",
+    "amazonUrl": "https://www.amazon.com/s?k=Jesus+and+the+Law+of+Moses+Paul+T.+Sloan"
+  },
+  {
+    "id": 290,
+    "title": "Leviticus on the Butcher's Block",
+    "author": "Phil Bray, Max Botner",
+    "cat": "theology",
+    "sub": "Biblical Studies & Hermeneutics",
+    "rel": "med",
+    "price": "$17.00",
+    "amazonUrl": "https://www.amazon.com/s?k=Leviticus+on+the+Butcher%27s+Block+Phil+Bray%2C+Max+Botner"
+  },
+  {
+    "id": 291,
+    "title": "Psalms (Apollos OT Commentary)",
+    "author": "David G. Firth",
+    "cat": "theology",
+    "sub": "Biblical Studies & Hermeneutics",
+    "rel": "med",
+    "price": "$50.21",
+    "amazonUrl": "https://www.amazon.com/s?k=Psalms+%28Apollos+OT+Commentary%29+David+G.+Firth"
+  },
+  {
+    "id": 292,
+    "title": "Four Views on Hell",
+    "author": "Zondervan, Preston Sprinkle",
+    "cat": "theology",
+    "sub": "Biblical Studies & Hermeneutics",
+    "rel": "med",
+    "price": "$9.49",
+    "amazonUrl": "https://www.amazon.com/s?k=Four+Views+on+Hell+Zondervan%2C+Preston+Sprinkle"
+  },
+  {
+    "id": 293,
+    "title": "Lamb of the Free",
+    "author": "Andrew Remington Rillera",
+    "cat": "theology",
+    "sub": "Biblical Studies & Hermeneutics",
+    "rel": "med",
+    "price": "$35.36",
+    "amazonUrl": "https://www.amazon.com/s?k=Lamb+of+the+Free+Andrew+Remington+Rillera"
+  },
+  {
+    "id": 294,
+    "title": "Parallel Classic Commentary on the Psalms",
+    "author": "Spurgeon, Calvin",
+    "cat": "theology",
+    "sub": "Biblical Studies & Hermeneutics",
+    "rel": "med",
+    "price": "$24.98",
+    "amazonUrl": "https://www.amazon.com/s?k=Parallel+Classic+Commentary+on+the+Psalms+Spurgeon%2C+Calvin"
+  },
+  {
+    "id": 295,
+    "title": "Commentary on John Vol. 1 (Cyril)",
+    "author": "Cyril of Alexandria",
+    "cat": "theology",
+    "sub": "Patristics & Church Fathers",
+    "rel": "med",
+    "price": "$45.75",
+    "amazonUrl": "https://www.amazon.com/s?k=Commentary+on+John+Vol.+1+%28Cyril%29+Cyril+of+Alexandria"
+  },
+  {
+    "id": 296,
+    "title": "Commentary on John Vol. 2 (Cyril)",
+    "author": "Cyril of Alexandria",
+    "cat": "theology",
+    "sub": "Patristics & Church Fathers",
+    "rel": "med",
+    "price": "$45.75",
+    "amazonUrl": "https://www.amazon.com/s?k=Commentary+on+John+Vol.+2+%28Cyril%29+Cyril+of+Alexandria"
+  },
+  {
+    "id": 297,
+    "title": "On the Cosmic Mystery of Jesus Christ (Maximus)",
+    "author": "Maximus",
+    "cat": "theology",
+    "sub": "Patristics & Church Fathers",
+    "rel": "high",
+    "price": "$17.00",
+    "amazonUrl": "https://www.amazon.com/s?k=On+the+Cosmic+Mystery+of+Jesus+Christ+%28Maximus%29+Maximus"
+  },
+  {
+    "id": 298,
+    "title": "On the Orthodox Faith",
+    "author": "St John of Damascus",
+    "cat": "theology",
+    "sub": "Patristics & Church Fathers",
+    "rel": "high",
+    "price": "\u2013",
+    "amazonUrl": "https://www.amazon.com/s?k=On+the+Orthodox+Faith+St+John+of+Damascus"
+  },
+  {
+    "id": 299,
+    "title": "Writings: Fount of Knowledge (John of Damascus)",
+    "author": "Saint John of Damascus",
+    "cat": "theology",
+    "sub": "Patristics & Church Fathers",
+    "rel": "med",
+    "price": "$19.77",
+    "amazonUrl": "https://www.amazon.com/s?k=Writings%3A+Fount+of+Knowledge+%28John+of+Damascus%29+Saint+John+of+Damascus"
+  },
+  {
+    "id": 300,
+    "title": "Three Treatises on the Divine Images",
+    "author": "St John of Damascus",
+    "cat": "theology",
+    "sub": "Patristics & Church Fathers",
+    "rel": "med",
+    "price": "$20.00",
+    "amazonUrl": "https://www.amazon.com/s?k=Three+Treatises+on+the+Divine+Images+St+John+of+Damascus"
+  },
+  {
+    "id": 301,
+    "title": "St. Irenaeus of Lyons: On the Apostolic Preaching",
+    "author": "St Irenaeus",
+    "cat": "theology",
+    "sub": "Patristics & Church Fathers",
+    "rel": "high",
+    "price": "$17.00",
+    "amazonUrl": "https://www.amazon.com/s?k=St.+Irenaeus+of+Lyons%3A+On+the+Apostolic+Preaching+St+Irenaeus"
+  },
+  {
+    "id": 302,
+    "title": "On the Apostolic Tradition",
+    "author": "Antipope Hippolytus",
+    "cat": "theology",
+    "sub": "Patristics & Church Fathers",
+    "rel": "med",
+    "price": "\u2013",
+    "amazonUrl": "https://www.amazon.com/s?k=On+the+Apostolic+Tradition+Antipope+Hippolytus"
+  },
+  {
+    "id": 303,
+    "title": "Lectures on the Christian Sacraments",
+    "author": "St Cyril of Jerusalem",
+    "cat": "theology",
+    "sub": "Patristics & Church Fathers",
+    "rel": "med",
+    "price": "$19.00",
+    "amazonUrl": "https://www.amazon.com/s?k=Lectures+on+the+Christian+Sacraments+St+Cyril+of+Jerusalem"
+  },
+  {
+    "id": 304,
+    "title": "Tertullian - Against the Valentinians",
+    "author": "Tertullian",
+    "cat": "theology",
+    "sub": "Patristics & Church Fathers",
+    "rel": "low",
+    "price": "$3.95",
+    "amazonUrl": "https://www.amazon.com/s?k=Tertullian+-+Against+the+Valentinians+Tertullian"
+  },
+  {
+    "id": 305,
+    "title": "Moral Reflections on the Book of Job",
+    "author": "Gregory the Great",
+    "cat": "theology",
+    "sub": "Patristics & Church Fathers",
+    "rel": "low",
+    "price": "$25.27",
+    "amazonUrl": "https://www.amazon.com/s?k=Moral+Reflections+on+the+Book+of+Job+Gregory+the+Great"
+  },
+  {
+    "id": 306,
+    "title": "The Life of Jesus Christ: Part Two Vol. 1",
+    "author": "Ludolph of Saxony",
+    "cat": "theology",
+    "sub": "Patristics & Church Fathers",
+    "rel": "low",
+    "price": "$69.13",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Life+of+Jesus+Christ%3A+Part+Two+Vol.+1+Ludolph+of+Saxony"
+  },
+  {
+    "id": 307,
+    "title": "St. Gregory of Nyssa: Lord's Prayer, Beatitudes",
+    "author": "Gregory of Nyssa",
+    "cat": "theology",
+    "sub": "Patristics & Church Fathers",
+    "rel": "med",
+    "price": "$32.95",
+    "amazonUrl": "https://www.amazon.com/s?k=St.+Gregory+of+Nyssa%3A+Lord%27s+Prayer%2C+Beatitudes+Gregory+of+Nyssa"
+  },
+  {
+    "id": 308,
+    "title": "Disputations on Holy Scripture",
+    "author": "William Whitaker",
+    "cat": "theology",
+    "sub": "Biblical Studies & Hermeneutics",
+    "rel": "low",
+    "price": "\u2013",
+    "amazonUrl": "https://www.amazon.com/s?k=Disputations+on+Holy+Scripture+William+Whitaker"
+  },
+  {
+    "id": 309,
+    "title": "The New Testament: Original Greek",
+    "author": "George Valsamis",
+    "cat": "theology",
+    "sub": "Biblical Studies & Hermeneutics",
+    "rel": "med",
+    "price": "$19.99",
+    "amazonUrl": "https://www.amazon.com/s?k=The+New+Testament%3A+Original+Greek+George+Valsamis"
+  },
+  {
+    "id": 310,
+    "title": "CSB Apologetics Study Bible",
+    "author": "CSB Bibles by Holman",
+    "cat": "theology",
+    "sub": "Biblical Studies & Hermeneutics",
+    "rel": "low",
+    "price": "$22.63",
+    "amazonUrl": "https://www.amazon.com/s?k=CSB+Apologetics+Study+Bible+CSB+Bibles+by+Holman"
+  },
+  {
+    "id": 311,
+    "title": "The Reformation Study Bible (ESV)",
+    "author": "R. C. Sproul",
+    "cat": "theology",
+    "sub": "Biblical Studies & Hermeneutics",
+    "rel": "med",
+    "price": "\u2013",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Reformation+Study+Bible+%28ESV%29+R.+C.+Sproul"
+  },
+  {
+    "id": 312,
+    "title": "ESV Reformation Study Bible",
+    "author": "R.C. Sproul",
+    "cat": "theology",
+    "sub": "Biblical Studies & Hermeneutics",
+    "rel": "med",
+    "price": "$46.22",
+    "amazonUrl": "https://www.amazon.com/s?k=ESV+Reformation+Study+Bible+R.C.+Sproul"
+  },
+  {
+    "id": 313,
+    "title": "NKJV Deluxe Gift Bible",
+    "author": "Thomas Nelson",
+    "cat": "theology",
+    "sub": "Biblical Studies & Hermeneutics",
+    "rel": "low",
+    "price": "$11.10",
+    "amazonUrl": "https://www.amazon.com/s?k=NKJV+Deluxe+Gift+Bible+Thomas+Nelson"
+  },
+  {
+    "id": 314,
+    "title": "NET Bible Full-notes Edition",
+    "author": "Thomas Nelson",
+    "cat": "theology",
+    "sub": "Biblical Studies & Hermeneutics",
+    "rel": "low",
+    "price": "\u2013",
+    "amazonUrl": "https://www.amazon.com/s?k=NET+Bible+Full-notes+Edition+Thomas+Nelson"
+  },
+  {
+    "id": 315,
+    "title": "One Nation Under Blackmail Vol. 1",
+    "author": "Whitney Alyse Webb",
+    "cat": "history",
+    "sub": "Global Power & Conspiracy",
+    "rel": "med",
+    "price": "$19.80",
+    "amazonUrl": "https://www.amazon.com/s?k=One+Nation+Under+Blackmail+Vol.+1+Whitney+Alyse+Webb"
+  },
+  {
+    "id": 316,
+    "title": "Chaos: Manson, CIA & Secret History",
+    "author": "Tom O'Neill",
+    "cat": "history",
+    "sub": "Global Power & Conspiracy",
+    "rel": "low",
+    "price": "$19.42",
+    "amazonUrl": "https://www.amazon.com/s?k=Chaos%3A+Manson%2C+CIA+%26+Secret+History+Tom+O%27Neill"
+  },
+  {
+    "id": 317,
+    "title": "Hollywood Babylon",
+    "author": "Kenneth Anger",
+    "cat": "history",
+    "sub": "Global Power & Conspiracy",
+    "rel": "low",
+    "price": "$10.24",
+    "amazonUrl": "https://www.amazon.com/s?k=Hollywood+Babylon+Kenneth+Anger"
+  },
+  {
+    "id": 318,
+    "title": "UFOs & Nukes",
+    "author": "Robert Lambert Hastings",
+    "cat": "history",
+    "sub": "Global Power & Conspiracy",
+    "rel": "low",
+    "price": "$34.95",
+    "amazonUrl": "https://www.amazon.com/s?k=UFOs+%26+Nukes+Robert+Lambert+Hastings"
+  },
+  {
+    "id": 319,
+    "title": "The UFO Deception",
+    "author": "Father Spyridon Bailey",
+    "cat": "history",
+    "sub": "Global Power & Conspiracy",
+    "rel": "low",
+    "price": "$9.50",
+    "amazonUrl": "https://www.amazon.com/s?k=The+UFO+Deception+Father+Spyridon+Bailey"
+  },
+  {
+    "id": 320,
+    "title": "The Case for Colonialism",
+    "author": "Bruce Gilley",
+    "cat": "history",
+    "sub": "Global Power & Conspiracy",
+    "rel": "low",
+    "price": "$21.99",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Case+for+Colonialism+Bruce+Gilley"
+  },
+  {
+    "id": 321,
+    "title": "A Jewish State",
+    "author": "Theodor Herzl",
+    "cat": "history",
+    "sub": "Jewish History & Nationalism",
+    "rel": "med",
+    "price": "$5.90",
+    "amazonUrl": "https://www.amazon.com/s?k=A+Jewish+State+Theodor+Herzl"
+  },
+  {
+    "id": 322,
+    "title": "Rome and Jerusalem",
+    "author": "Moses Hess",
+    "cat": "history",
+    "sub": "Jewish History & Nationalism",
+    "rel": "med",
+    "price": "$9.99",
+    "amazonUrl": "https://www.amazon.com/s?k=Rome+and+Jerusalem+Moses+Hess"
+  },
+  {
+    "id": 323,
+    "title": "You Gentiles",
+    "author": "Maurice Samuel",
+    "cat": "history",
+    "sub": "Jewish History & Nationalism",
+    "rel": "low",
+    "price": "$11.95",
+    "amazonUrl": "https://www.amazon.com/s?k=You+Gentiles+Maurice+Samuel"
+  },
+  {
+    "id": 324,
+    "title": "How I Stopped Being a Jew",
+    "author": "Shlomo Sand",
+    "cat": "history",
+    "sub": "Jewish History & Nationalism",
+    "rel": "med",
+    "price": "$16.95",
+    "amazonUrl": "https://www.amazon.com/s?k=How+I+Stopped+Being+a+Jew+Shlomo+Sand"
+  },
+  {
+    "id": 325,
+    "title": "A Brief Global History of the Left",
+    "author": "Shlomo Sand",
+    "cat": "history",
+    "sub": "Jewish History & Nationalism",
+    "rel": "med",
+    "price": "$23.48",
+    "amazonUrl": "https://www.amazon.com/s?k=A+Brief+Global+History+of+the+Left+Shlomo+Sand"
+  },
+  {
+    "id": 326,
+    "title": "The Thirteenth Tribe",
+    "author": "Arthur Koestler",
+    "cat": "history",
+    "sub": "Jewish History & Nationalism",
+    "rel": "med",
+    "price": "$10.89",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Thirteenth+Tribe+Arthur+Koestler"
+  },
+  {
+    "id": 327,
+    "title": "Sigmund Freud and the Jewish Mystical Tradition",
+    "author": "David Bakan",
+    "cat": "history",
+    "sub": "Jewish History & Nationalism",
+    "rel": "med",
+    "price": "$15.65",
+    "amazonUrl": "https://www.amazon.com/s?k=Sigmund+Freud+and+the+Jewish+Mystical+Tradition+David+Bakan"
+  },
+  {
+    "id": 328,
+    "title": "200 Years Together I",
+    "author": "Aleksandr Solzhenitsyn",
+    "cat": "history",
+    "sub": "Jewish History & Nationalism",
+    "rel": "med",
+    "price": "$30.00",
+    "amazonUrl": "https://www.amazon.com/s?k=200+Years+Together+I+Aleksandr+Solzhenitsyn"
+  },
+  {
+    "id": 329,
+    "title": "Hasidism Incarnate",
+    "author": "Shaul Magid",
+    "cat": "history",
+    "sub": "Jewish History & Nationalism",
+    "rel": "med",
+    "price": "$75.00",
+    "amazonUrl": "https://www.amazon.com/s?k=Hasidism+Incarnate+Shaul+Magid"
+  },
+  {
+    "id": 330,
+    "title": "Becoming Brigitte",
+    "author": "Xavier Poussard",
+    "cat": "history",
+    "sub": "Global Power & Conspiracy",
+    "rel": "low",
+    "price": "$27.93",
+    "amazonUrl": "https://www.amazon.com/s?k=Becoming+Brigitte+Xavier+Poussard"
+  },
+  {
+    "id": 331,
+    "title": "The Secret Founding of America",
+    "author": "Nicholas Hagger",
+    "cat": "history",
+    "sub": "Global Power & Conspiracy",
+    "rel": "low",
+    "price": "$27.99",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Secret+Founding+of+America+Nicholas+Hagger"
+  },
+  {
+    "id": 332,
+    "title": "The Assault on Truth",
+    "author": "Jeffrey Masson",
+    "cat": "history",
+    "sub": "Pathology of Modern Society",
+    "rel": "med",
+    "price": "$24.70",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Assault+on+Truth+Jeffrey+Masson"
+  },
+  {
+    "id": 333,
+    "title": "Unwell Women",
+    "author": "Elinor Cleghorn",
+    "cat": "history",
+    "sub": "Pathology of Modern Society",
+    "rel": "med",
+    "price": "$14.99",
+    "amazonUrl": "https://www.amazon.com/s?k=Unwell+Women+Elinor+Cleghorn"
+  },
+  {
+    "id": 334,
+    "title": "The Song of the Cell",
+    "author": "Siddhartha Mukherjee",
+    "cat": "history",
+    "sub": "Pathology of Modern Society",
+    "rel": "med",
+    "price": "$19.94",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Song+of+the+Cell+Siddhartha+Mukherjee"
+  },
+  {
+    "id": 335,
+    "title": "New Reformation: Notes of a Neolithic Conservative",
+    "author": "Paul Goodman",
+    "cat": "history",
+    "sub": "Pathology of Modern Society",
+    "rel": "med",
+    "price": "$12.40",
+    "amazonUrl": "https://www.amazon.com/s?k=New+Reformation%3A+Notes+of+a+Neolithic+Conservative+Paul+Goodman"
+  },
+  {
+    "id": 336,
+    "title": "The Not-So-Intelligent Designer",
+    "author": "Abby Hafer",
+    "cat": "other",
+    "sub": "Health & Food",
+    "rel": "med",
+    "price": "$37.32",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Not-So-Intelligent+Designer+Abby+Hafer"
+  },
+  {
+    "id": 337,
+    "title": "Theology of the Pain of God",
+    "author": "Kazoh Kitamori",
+    "cat": "theology",
+    "sub": "Faith, Race & Liberation",
+    "rel": "high",
+    "price": "$23.54",
+    "amazonUrl": "https://www.amazon.com/s?k=Theology+of+the+Pain+of+God+Kazoh+Kitamori"
+  },
+  {
+    "id": 338,
+    "title": "Christ the Eternal Tao",
+    "author": "Hieromonk Damascene",
+    "cat": "theology",
+    "sub": "Orthodox Spirituality",
+    "rel": "high",
+    "price": "$21.00",
+    "amazonUrl": "https://www.amazon.com/s?k=Christ+the+Eternal+Tao+Hieromonk+Damascene"
+  },
+  {
+    "id": 339,
+    "title": "The Complete Writings (Zhuangzi)",
+    "author": "Zhuangzi",
+    "cat": "history",
+    "sub": "Interfaith & Comparative Religion",
+    "rel": "high",
+    "price": "$13.99",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Complete+Writings+%28Zhuangzi%29+Zhuangzi"
+  },
+  {
+    "id": 340,
+    "title": "The Analects",
+    "author": "Confucius",
+    "cat": "history",
+    "sub": "Interfaith & Comparative Religion",
+    "rel": "high",
+    "price": "$12.00",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Analects+Confucius"
+  },
+  {
+    "id": 341,
+    "title": "Christ's Samurai",
+    "author": "Jonathan Clements",
+    "cat": "history",
+    "sub": "Interfaith & Comparative Religion",
+    "rel": "med",
+    "price": "$24.99",
+    "amazonUrl": "https://www.amazon.com/s?k=Christ%27s+Samurai+Jonathan+Clements"
+  },
+  {
+    "id": 342,
+    "title": "The Teachings of Don Juan",
+    "author": "Carlos Castaneda",
+    "cat": "history",
+    "sub": "Interfaith & Comparative Religion",
+    "rel": "med",
+    "price": "$8.25",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Teachings+of+Don+Juan+Carlos+Castaneda"
+  },
+  {
+    "id": 343,
+    "title": "Proto: How One Ancient Language Went Global",
+    "author": "Laura Spinney",
+    "cat": "history",
+    "sub": "Interfaith & Comparative Religion",
+    "rel": "med",
+    "price": "$18.01",
+    "amazonUrl": "https://www.amazon.com/s?k=Proto%3A+How+One+Ancient+Language+Went+Global+Laura+Spinney"
+  },
+  {
+    "id": 344,
+    "title": "Wilder Shores of Love",
+    "author": "Lesley Blanch",
+    "cat": "history",
+    "sub": "Interfaith & Comparative Religion",
+    "rel": "low",
+    "price": "$19.81",
+    "amazonUrl": "https://www.amazon.com/s?k=Wilder+Shores+of+Love+Lesley+Blanch"
+  },
+  {
+    "id": 345,
+    "title": "The Sabres of Paradise",
+    "author": "Lesley Blanch",
+    "cat": "history",
+    "sub": "Interfaith & Comparative Religion",
+    "rel": "low",
+    "price": "$23.50",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Sabres+of+Paradise+Lesley+Blanch"
+  },
+  {
+    "id": 346,
+    "title": "The Four Vision Quests of Jesus",
+    "author": "Steven Charleston",
+    "cat": "history",
+    "sub": "Interfaith & Comparative Religion",
+    "rel": "med",
+    "price": "$9.03",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Four+Vision+Quests+of+Jesus+Steven+Charleston"
+  },
+  {
+    "id": 348,
+    "title": "The Worst Ideas In Western Philosophy",
+    "author": "Sophia Blackwell",
+    "cat": "philosophy",
+    "sub": "Modern & Contemporary Philosophy",
+    "rel": "med",
+    "price": "$12.99",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Worst+Ideas+In+Western+Philosophy+Sophia+Blackwell"
+  },
+  {
+    "id": 349,
+    "title": "The Christian's Handbook to Logical Fallacies",
+    "author": "Eitan Bar",
+    "cat": "philosophy",
+    "sub": "Modern & Contemporary Philosophy",
+    "rel": "med",
+    "price": "$14.95",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Christian%27s+Handbook+to+Logical+Fallacies+Eitan+Bar"
+  },
+  {
+    "id": 350,
+    "title": "Space, Time, and Relativity",
+    "author": "Rolf Nevanlinna",
+    "cat": "philosophy",
+    "sub": "Mathematics & Logic",
+    "rel": "med",
+    "price": "\u2013",
+    "amazonUrl": "https://www.amazon.com/s?k=Space%2C+Time%2C+and+Relativity+Rolf+Nevanlinna"
+  },
+  {
+    "id": 351,
+    "title": "The Philosopher's Field Guide",
+    "author": "Ryan A Bush",
+    "cat": "philosophy",
+    "sub": "Modern & Contemporary Philosophy",
+    "rel": "med",
+    "price": "$19.99",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Philosopher%27s+Field+Guide+Ryan+A+Bush"
+  },
+  {
+    "id": 352,
+    "title": "Autobiography of a Slave: Juan Francisco Manzano",
+    "author": "Juan Francisco Manzano",
+    "cat": "africa",
+    "sub": "African Diaspora Spirituality",
+    "rel": "med",
+    "price": "$9.99",
+    "amazonUrl": "https://www.amazon.com/s?k=Autobiography+of+a+Slave%3A+Juan+Francisco+Manzano+Juan+Francisco+Manzano"
+  },
+  {
+    "id": 353,
+    "title": "An Autobiography: Amanda Smith",
+    "author": "Amanda Smith",
+    "cat": "africa",
+    "sub": "African Diaspora Spirituality",
+    "rel": "med",
+    "price": "$15.61",
+    "amazonUrl": "https://www.amazon.com/s?k=An+Autobiography%3A+Amanda+Smith+Amanda+Smith"
+  },
+  {
+    "id": 354,
+    "title": "Haile Selassie: The Life and Legacy",
+    "author": "Charles River Editors",
+    "cat": "africa",
+    "sub": "African Diaspora Spirituality",
+    "rel": "med",
+    "price": "$11.14",
+    "amazonUrl": "https://www.amazon.com/s?k=Haile+Selassie%3A+The+Life+and+Legacy+Charles+River+Editors"
+  },
+  {
+    "id": 355,
+    "title": "The Colonized Man Is an Envious Man",
+    "author": "Restoring the African Mind",
+    "cat": "africa",
+    "sub": "African History & Politics",
+    "rel": "med",
+    "price": "$11.00",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Colonized+Man+Is+an+Envious+Man+Restoring+the+African+Mind"
+  },
+  {
+    "id": 356,
+    "title": "Book of Common Prayer (2019)",
+    "author": "Anglican Liturgy Press",
+    "cat": "theology",
+    "sub": "Orthodox Spirituality",
+    "rel": "med",
+    "price": "$31.95",
+    "amazonUrl": "https://www.amazon.com/s?k=Book+of+Common+Prayer+%282019%29+Anglican+Liturgy+Press"
+  },
+  {
+    "id": 357,
+    "title": "Sacred Meditations",
+    "author": "Johann Gerhard",
+    "cat": "theology",
+    "sub": "Contemporary Christian Living",
+    "rel": "low",
+    "price": "$16.00",
+    "amazonUrl": "https://www.amazon.com/s?k=Sacred+Meditations+Johann+Gerhard"
+  },
+  {
+    "id": 358,
+    "title": "Hours of Spiritual Refreshment",
+    "author": "Henry M\u00fcller",
+    "cat": "theology",
+    "sub": "Contemporary Christian Living",
+    "rel": "low",
+    "price": "$16.00",
+    "amazonUrl": "https://www.amazon.com/s?k=Hours+of+Spiritual+Refreshment+Henry+M%C3%BCller"
+  },
+  {
+    "id": 359,
+    "title": "True Christianity: Book I",
+    "author": "Johann Arndt",
+    "cat": "theology",
+    "sub": "Contemporary Christian Living",
+    "rel": "med",
+    "price": "$16.00",
+    "amazonUrl": "https://www.amazon.com/s?k=True+Christianity%3A+Book+I+Johann+Arndt"
+  },
+  {
+    "id": 360,
+    "title": "God on Mute",
+    "author": "Pete Greig",
+    "cat": "theology",
+    "sub": "Contemporary Christian Living",
+    "rel": "med",
+    "price": "$11.75",
+    "amazonUrl": "https://www.amazon.com/s?k=God+on+Mute+Pete+Greig"
+  },
+  {
+    "id": 361,
+    "title": "A Way to Pray",
+    "author": "Matthew Henry",
+    "cat": "theology",
+    "sub": "Contemporary Christian Living",
+    "rel": "med",
+    "price": "$51.47",
+    "amazonUrl": "https://www.amazon.com/s?k=A+Way+to+Pray+Matthew+Henry"
+  },
+  {
+    "id": 362,
+    "title": "A Simple Way to Pray",
+    "author": "Matthew Harrison",
+    "cat": "theology",
+    "sub": "Contemporary Christian Living",
+    "rel": "med",
+    "price": "$3.99",
+    "amazonUrl": "https://www.amazon.com/s?k=A+Simple+Way+to+Pray+Matthew+Harrison"
+  },
+  {
+    "id": 363,
+    "title": "My Prayer Book",
+    "author": "Concordia Publishing House",
+    "cat": "theology",
+    "sub": "Contemporary Christian Living",
+    "rel": "low",
+    "price": "$13.97",
+    "amazonUrl": "https://www.amazon.com/s?k=My+Prayer+Book+Concordia+Publishing+House"
+  },
+  {
+    "id": 364,
+    "title": "Praying the Hours in Ordinary Life",
+    "author": "Lauralee Farrer",
+    "cat": "theology",
+    "sub": "Catholic & Broad Christian Mysticism",
+    "rel": "med",
+    "price": "$30.00",
+    "amazonUrl": "https://www.amazon.com/s?k=Praying+the+Hours+in+Ordinary+Life+Lauralee+Farrer"
+  },
+  {
+    "id": 366,
+    "title": "Holier Than Thou",
+    "author": "Jackie Hill Perry",
+    "cat": "theology",
+    "sub": "Contemporary Christian Living",
+    "rel": "med",
+    "price": "$9.97",
+    "amazonUrl": "https://www.amazon.com/s?k=Holier+Than+Thou+Jackie+Hill+Perry"
+  },
+  {
+    "id": 367,
+    "title": "Calling Out the Called",
+    "author": "Scott Pace, Shane Pruitt",
+    "cat": "theology",
+    "sub": "Contemporary Christian Living",
+    "rel": "low",
+    "price": "$9.39",
+    "amazonUrl": "https://www.amazon.com/s?k=Calling+Out+the+Called+Scott+Pace%2C+Shane+Pruitt"
+  },
+  {
+    "id": 368,
+    "title": "Questioning Evangelism",
+    "author": "Randy Newman",
+    "cat": "theology",
+    "sub": "Contemporary Christian Living",
+    "rel": "med",
+    "price": "$18.63",
+    "amazonUrl": "https://www.amazon.com/s?k=Questioning+Evangelism+Randy+Newman"
+  },
+  {
+    "id": 369,
+    "title": "Relational Spirituality",
+    "author": "Todd W. Hall",
+    "cat": "theology",
+    "sub": "Contemporary Christian Living",
+    "rel": "med",
+    "price": "$26.43",
+    "amazonUrl": "https://www.amazon.com/s?k=Relational+Spirituality+Todd+W.+Hall"
+  },
+  {
+    "id": 370,
+    "title": "Absolute Surrender",
+    "author": "Andrew Murray",
+    "cat": "theology",
+    "sub": "Contemporary Christian Living",
+    "rel": "med",
+    "price": "$12.02",
+    "amazonUrl": "https://www.amazon.com/s?k=Absolute+Surrender+Andrew+Murray"
+  },
+  {
+    "id": 371,
+    "title": "Lost and Found at the Same Time",
+    "author": "Jordan River",
+    "cat": "theology",
+    "sub": "Contemporary Christian Living",
+    "rel": "low",
+    "price": "$11.11",
+    "amazonUrl": "https://www.amazon.com/s?k=Lost+and+Found+at+the+Same+Time+Jordan+River"
+  },
+  {
+    "id": 372,
+    "title": "How Jesus Heals Horny",
+    "author": "Robert Santi",
+    "cat": "theology",
+    "sub": "Marriage, Family & Spiritual Formation",
+    "rel": "low",
+    "price": "$10.00",
+    "amazonUrl": "https://www.amazon.com/s?k=How+Jesus+Heals+Horny+Robert+Santi"
+  },
+  {
+    "id": 373,
+    "title": "Religious Potential of the Child",
+    "author": "Sofia Cavalletti",
+    "cat": "theology",
+    "sub": "Marriage, Family & Spiritual Formation",
+    "rel": "med",
+    "price": "$28.00",
+    "amazonUrl": "https://www.amazon.com/s?k=Religious+Potential+of+the+Child+Sofia+Cavalletti"
+  },
+  {
+    "id": 374,
+    "title": "St John Chrysostom \u2013 On Marriage and Family Life",
+    "author": "St John Chrysostom",
+    "cat": "theology",
+    "sub": "Marriage, Family & Spiritual Formation",
+    "rel": "med",
+    "price": "$16.00",
+    "amazonUrl": "https://www.amazon.com/s?k=St+John+Chrysostom+%E2%80%93+On+Marriage+and+Family+Life+St+John+Chrysostom"
+  },
+  {
+    "id": 375,
+    "title": "The Occult Renaissance Church of Rome",
+    "author": "Michael Hoffman",
+    "cat": "theology",
+    "sub": "Catholic & Broad Christian Mysticism",
+    "rel": "low",
+    "price": "$74.95",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Occult+Renaissance+Church+of+Rome+Michael+Hoffman"
+  },
+  {
+    "id": 376,
+    "title": "I Know a Man in Christ: Elder Sophrony",
+    "author": "Metropolitan Hierotheos",
+    "cat": "theology",
+    "sub": "Orthodox Spirituality",
+    "rel": "med",
+    "price": "\u2013",
+    "amazonUrl": "https://www.amazon.com/s?k=I+Know+a+Man+in+Christ%3A+Elder+Sophrony+Metropolitan+Hierotheos"
+  },
+  {
+    "id": 377,
+    "title": "Our Geronda",
+    "author": "Sisters of Monastery",
+    "cat": "theology",
+    "sub": "Orthodox Spirituality",
+    "rel": "low",
+    "price": "\u2013",
+    "amazonUrl": "https://www.amazon.com/s?k=Our+Geronda+Sisters+of+Monastery"
+  },
+  {
+    "id": 378,
+    "title": "Saint Nektarios: The Saint of Our Century",
+    "author": "Sotos Chondropoulos",
+    "cat": "theology",
+    "sub": "Orthodox Spirituality",
+    "rel": "low",
+    "price": "$52.97",
+    "amazonUrl": "https://www.amazon.com/s?k=Saint+Nektarios%3A+The+Saint+of+Our+Century+Sotos+Chondropoulos"
+  },
+  {
+    "id": 379,
+    "title": "To Be a Christian: An Anglican Catechism",
+    "author": "J.I. Packer",
+    "cat": "theology",
+    "sub": "Protestant & Reformed Theology",
+    "rel": "med",
+    "price": "\u2013",
+    "amazonUrl": "https://www.amazon.com/s?k=To+Be+a+Christian%3A+An+Anglican+Catechism+J.I.+Packer"
+  },
+  {
+    "id": 380,
+    "title": "The Principle of Protestantism",
+    "author": "Philip Schaff",
+    "cat": "theology",
+    "sub": "Protestant & Reformed Theology",
+    "rel": "med",
+    "price": "$32.00",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Principle+of+Protestantism+Philip+Schaff"
+  },
+  {
+    "id": 381,
+    "title": "The Journal of John Wesley",
+    "author": "John Wesley",
+    "cat": "theology",
+    "sub": "Protestant & Reformed Theology",
+    "rel": "med",
+    "price": "$10.24",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Journal+of+John+Wesley+John+Wesley"
+  },
+  {
+    "id": 382,
+    "title": "A Little Life",
+    "author": "Hanya Yanagihara",
+    "cat": "fiction",
+    "sub": "Literary Canon & Essays",
+    "rel": "med",
+    "price": "$10.29",
+    "amazonUrl": "https://www.amazon.com/s?k=A+Little+Life+Hanya+Yanagihara"
+  },
+  {
+    "id": 383,
+    "title": "The Short Stories of Virginia Woolf",
+    "author": "Virginia Woolf",
+    "cat": "fiction",
+    "sub": "Literary Canon & Essays",
+    "rel": "med",
+    "price": "\u2013",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Short+Stories+of+Virginia+Woolf+Virginia+Woolf"
+  },
+  {
+    "id": 384,
+    "title": "Easton Press Harvard Classics Full Set",
+    "author": "Dr. Charles W. Eliot",
+    "cat": "fiction",
+    "sub": "Literary Canon & Essays",
+    "rel": "high",
+    "price": "\u2013",
+    "amazonUrl": "https://www.amazon.com/s?k=Easton+Press+Harvard+Classics+Full+Set+Dr.+Charles+W.+Eliot"
+  },
+  {
+    "id": 385,
+    "title": "Daughter",
+    "author": "Claudia Dey",
+    "cat": "fiction",
+    "sub": "Literary Canon & Essays",
+    "rel": "low",
+    "price": "$11.33",
+    "amazonUrl": "https://www.amazon.com/s?k=Daughter+Claudia+Dey"
+  },
+  {
+    "id": 386,
+    "title": "The Miracle of Mercy Land",
+    "author": "River Jordan",
+    "cat": "fiction",
+    "sub": "African & World Literature",
+    "rel": "low",
+    "price": "$39.99",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Miracle+of+Mercy+Land+River+Jordan"
+  },
+  {
+    "id": 387,
+    "title": "The Housemaid",
+    "author": "Freida McFadden",
+    "cat": "fiction",
+    "sub": "African & World Literature",
+    "rel": "low",
+    "price": "$10.78",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Housemaid+Freida+McFadden"
+  },
+  {
+    "id": 388,
+    "title": "The Daughters' War (Blacktongue)",
+    "author": "Christopher Buehlman",
+    "cat": "fiction",
+    "sub": "African & World Literature",
+    "rel": "low",
+    "price": "$16.47",
+    "amazonUrl": "https://www.amazon.com/s?k=The+Daughters%27+War+%28Blacktongue%29+Christopher+Buehlman"
+  },
+  {
+    "id": 389,
+    "title": "Madonna in a Fur Coat",
+    "author": "Sabahattin Ali",
+    "cat": "fiction",
+    "sub": "Russian & European Classics",
+    "rel": "med",
+    "price": "$14.50",
+    "amazonUrl": "https://www.amazon.com/s?k=Madonna+in+a+Fur+Coat+Sabahattin+Ali"
+  },
+  {
+    "id": 390,
+    "title": "Leadership by the Good Book",
+    "author": "David L. Steward",
+    "cat": "media",
+    "sub": "Rhetoric, Psychology & Persuasion",
+    "rel": "med",
+    "price": "$22.32",
+    "amazonUrl": "https://www.amazon.com/s?k=Leadership+by+the+Good+Book+David+L.+Steward"
+  },
+  {
+    "id": 391,
+    "title": "Inside American Education",
+    "author": "Thomas Sowell",
+    "cat": "media",
+    "sub": "Media Literacy & Manipulation",
+    "rel": "high",
+    "price": "$20.79",
+    "amazonUrl": "https://www.amazon.com/s?k=Inside+American+Education+Thomas+Sowell"
+  }
+]
