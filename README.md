@@ -21,10 +21,18 @@ Edit books locally with `npm start`, then redeploy to publish changes.
 
 ```bash
 npm install
-npm start
+npm run dev     # recommended while working
 ```
 
-Then open **http://localhost:3000** in your browser.
+Dev mode serves everything on port 3000 and reloads the browser by itself, so you never need to restart:
+
+- **http://localhost:3000/**: the public storefront, live from `site/` (no build step)
+- **http://localhost:3000/admin**: the book manager, for adding and editing books
+
+Editing files in `site/` or `public/` reloads the page (CSS changes swap in without a reload),
+saving a book in the admin refreshes the storefront, and editing `server.js` restarts the server.
+
+`npm start` runs the plain admin at **http://localhost:3000** with no reloading.
 
 ## Features
 

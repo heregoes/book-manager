@@ -4,12 +4,14 @@ const path = require('path');
 const cors = require('cors');
 
 const app = express();
-const PORT = 3000;
+const PORT = Number(process.env.PORT) || 3000;
+const DEV = process.argv.includes('--dev');
 const DATA_FILE = path.join(__dirname, 'books.json');
+const SITE_DIR = path.join(__dirname, 'site');
+const ADMIN_DIR = path.join(__dirname, 'public');
 
 app.use(cors());
 app.use(express.json());
-app.use(express.static(path.join(__dirname, 'public')));
 
 function readBooks() {
   return JSON.parse(fs.readFileSync(DATA_FILE, 'utf8'));
@@ -54,6 +56,20 @@ app.delete('/api/books/:id', (req, res) => {
   res.json({ ok: true });
 });
 
-app.listen(PORT, () => {
-  console.log(`Book manager running at http://localhost:${PORT}`);
+if (DEV) {
+  require('./scripts/dev')(app, { SITE_DIR, ADMIN_DIR, DATA_FILE });
+} else {
+  app.use(express.static(ADMIN_DIR));
+}
+
+// In dev mode, listen on this machine only: the API has no authentication.
+const HOST = DEV ? '127.0.0.1' : undefined;
+app.listen(PORT, HOST, () => {
+  if (DEV) {
+    console.log(`Dev mode, with live reload`);
+    console.log(`  Storefront  http://localhost:${PORT}/`);
+    console.log(`  Admin       http://localhost:${PORT}/admin`);
+  } else {
+    console.log(`Book manager running at http://localhost:${PORT}`);
+  }
 });
