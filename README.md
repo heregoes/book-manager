@@ -2,10 +2,25 @@
 
 A simple local web app for managing your book list. All data is stored in `books.json`.
 
+## Make your own library (/create/)
+
+Anyone can turn their own reading list into a site like Marginalia at **/create/**, with no code:
+
+1. Drop in a Goodreads export, a spreadsheet saved as CSV, a pasted list, or the
+   `books.json` + `site.json` of a site they made before.
+2. Choose a name, headline, accent colour and where "buy" links go (Amazon or Bookshop.org).
+3. Watch the live preview, then download a ready-to-host `.zip`.
+4. Drag the unzipped folder onto https://app.netlify.com/drop (free) to put it online.
+
+It all runs in the browser: lists are never uploaded. Work in progress is kept in the
+browser's local storage. The builder lives in `site/create/`. Generated sites run the same
+storefront code (`app.js`, `config.js`, `styles.css`) driven by their own `site.json` and `books.json`.
+
 ## Public storefront (Marginalia)
 
 `site/` holds the public, read-only storefront: generated typographic covers, a browsable shelf,
 rooms, a filterable catalogue and shareable book links (`?book=<id>`, `?cat=`, `?q=`).
+Its name, headline, colour, rooms and featured picks are set in `site/site.json`.
 It is deployed to Vercel as static files; it never talks to the Express API.
 
 ```bash

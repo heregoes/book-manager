@@ -1,0 +1,28 @@
+{
+  "name": "Marginalia",
+  "title": "Marginalia — A curated library of books for the long conversation",
+  "tagline": "An independent, hand-curated library",
+  "headline": ["Books for", "the *long*", "conversation."],
+  "intro": "A shelf of books on God, the mind, Africa, power, and the stories that hold them together. Gathered slowly, one recommendation at a time.",
+  "accent": 33,
+  "store": "amazon",
+  "promoteBuilder": true,
+  "rooms": [
+    { "key": "theology",   "name": "Theology",   "label": "Theology & Spirituality", "h": 262, "c": 0.09 },
+    { "key": "philosophy", "name": "Philosophy", "label": "Philosophy",              "h": 150, "c": 0.07 },
+    { "key": "africa",     "name": "Africa",     "label": "Africa & the Diaspora",   "h": 66,  "c": 0.11 },
+    { "key": "history",    "name": "History",    "label": "History & Society",       "h": 315, "c": 0.07 },
+    { "key": "media",      "name": "Media",      "label": "Media & Persuasion",      "h": 33,  "c": 0.13 },
+    { "key": "fiction",    "name": "Literature", "label": "Literature & Poetry",     "h": 8,   "c": 0.11 },
+    { "key": "tech",       "name": "Technology", "label": "Technology",              "h": 195, "c": 0.07 },
+    { "key": "finance",    "name": "Money",      "label": "Money & Economics",       "h": 100, "c": 0.08 },
+    { "key": "other",      "name": "Miscellany", "label": "Mind, Body & Miscellany", "h": 55,  "c": 0.035 }
+  ],
+  "picks": [
+    { "id": 92,  "note": "Written in a prison cell while its author awaited execution, a dialogue with Lady Philosophy about fortune, suffering and what cannot be taken from us. One of the most-read books of the Middle Ages, and still among the most consoling." },
+    { "id": 160, "note": "C. L. R. James’s 1938 history of the Haitian Revolution and Toussaint Louverture, the slave revolt that founded a nation." },
+    { "id": 88,  "note": "Neil Postman’s 1985 warning that public life, once it is shaped by television, turns into entertainment." },
+    { "id": 2,   "note": "Ecstatic, playful poems of longing and union from the thirteenth-century Persian mystic." },
+    { "id": 80,  "note": "Four nights in St Petersburg with a lonely dreamer. Early Dostoevsky, tender and brief." }
+  ]
+}

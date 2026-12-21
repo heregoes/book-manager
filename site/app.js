@@ -1,32 +1,18 @@
-/* Marginalia — storefront behaviour. No dependencies. */
+/* Library storefront behaviour. No dependencies. Text, rooms and picks come from site.json. */
 
 document.documentElement.classList.add('js');
 
-const ROOMS = {
-  theology:   { name: 'Theology',   label: 'Theology & Spirituality', h: 262, c: 0.09 },
-  philosophy: { name: 'Philosophy', label: 'Philosophy',              h: 150, c: 0.07 },
-  africa:     { name: 'Africa',     label: 'Africa & the Diaspora',   h: 66,  c: 0.11 },
-  history:    { name: 'History',    label: 'History & Society',       h: 315, c: 0.07 },
-  media:      { name: 'Media',      label: 'Media & Persuasion',      h: 33,  c: 0.13 },
-  fiction:    { name: 'Literature', label: 'Literature & Poetry',     h: 8,   c: 0.11 },
-  tech:       { name: 'Technology', label: 'Technology',              h: 195, c: 0.07 },
-  finance:    { name: 'Money',      label: 'Money & Economics',       h: 100, c: 0.08 },
-  other:      { name: 'Miscellany', label: 'Mind, Body & Miscellany', h: 55,  c: 0.035 },
-};
+import { normalizeConfig, buildRooms, applyConfig, linkLabel, STORES } from './config.js';
+
+let CONFIG = normalizeConfig();
+let ROOMS = {};
+let PICKS = [];
 
 const REL = {
   high: 'Essential',
   med: 'Recommended',
   low: 'Further reading',
 };
-
-const PICKS = [
-  { id: 92,  note: 'Written in a prison cell while its author awaited execution, a dialogue with Lady Philosophy about fortune, suffering and what cannot be taken from us. One of the most-read books of the Middle Ages, and still among the most consoling.' },
-  { id: 160, note: 'C. L. R. James’s 1938 history of the Haitian Revolution and Toussaint Louverture, the slave revolt that founded a nation.' },
-  { id: 88,  note: 'Neil Postman’s 1985 warning that public life, once it is shaped by television, turns into entertainment.' },
-  { id: 2,   note: 'Ecstatic, playful poems of longing and union from the thirteenth-century Persian mystic.' },
-  { id: 80,  note: 'Four nights in St Petersburg with a lonely dreamer. Early Dostoevsky, tender and brief.' },
-];
 
 const PAGE = 48;
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -72,7 +58,7 @@ function titleCase(s) {
 function safeUrl(u) {
   try {
     const url = new URL(u);
-    return url.protocol === 'https:' && /(^|\.)amazon\.[a-z.]+$/.test(url.hostname) ? url.href : null;
+    return url.protocol === 'https:' ? url.href : null;
   } catch { return null; }
 }
 
@@ -81,7 +67,7 @@ const numberWord = n => ['Zero', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', '
 
 /* ---------- covers & spines ---------- */
 function palette(b) {
-  const room = ROOMS[b.cat] ?? ROOMS.other;
+  const room = ROOMS[b.cat] ?? { h: 40, c: 0.05 };
   const hv = b.hash;
   return {
     '--h': String(room.h + ((hv % 25) - 12)),
@@ -97,7 +83,7 @@ function cover(b) {
   return el('div', { class: `cover ${size}`, 'data-tpl': String(b.hash % 4), vars: palette(b), 'aria-hidden': 'true' },
     el('div', { class: 'cover__in' },
       el('span', { class: 'cover__mono', text: initial }),
-      el('span', { class: 'cover__kicker', text: ROOMS[b.cat]?.name ?? 'Marginalia' }),
+      el('span', { class: 'cover__kicker', text: ROOMS[b.cat]?.name ?? CONFIG.name }),
       el('span', { class: 'cover__title', text: b.display }),
       el('span', { class: 'cover__rule' }),
       el('span', { class: 'cover__author', text: b.author }),
@@ -135,10 +121,26 @@ init().catch(err => {
   if (g) g.textContent = 'The shelves could not be loaded. Please refresh the page.';
 });
 
+async function loadData() {
+  if (new URLSearchParams(location.search).has('preview')) {
+    // The builder at /create/ stores the site being made in this browser only.
+    const saved = JSON.parse(localStorage.getItem('library-builder:preview') || 'null');
+    if (saved) return saved;
+  }
+  const [cfg, books] = await Promise.all([
+    fetch('./site.json').then(r => (r.ok ? r.json() : {})).catch(() => ({})),
+    fetch('./books.json').then(r => { if (!r.ok) throw new Error(`books.json ${r.status}`); return r.json(); }),
+  ]);
+  return { config: cfg, books };
+}
+
 async function init() {
-  const res = await fetch('/books.json');
-  if (!res.ok) throw new Error(`books.json ${res.status}`);
-  const raw = await res.json();
+  const data = await loadData();
+  const raw = Array.isArray(data.books) ? data.books : [];
+  CONFIG = normalizeConfig(data.config);
+  document.documentElement.style.setProperty('--accent-h', String(CONFIG.accent));
+  applyConfig(document, CONFIG);
+  BASE_TITLE = document.title;
 
   BOOKS = raw.map((b, i) => {
     const n = parseFloat(String(b.price).replace(/[^0-9.]/g, ''));
@@ -148,14 +150,20 @@ async function init() {
       order: i,
       display,
       author: String(b.author || 'Unknown').trim(),
-      cat: ROOMS[b.cat] ? b.cat : 'other',
+      cat: String(b.cat || 'general'),
+      sub: String(b.sub || ''),
+      rel: ['high', 'med', 'low'].includes(b.rel) ? b.rel : 'med',
       priceNum: Number.isFinite(n) ? n : null,
-      url: safeUrl(b.amazonUrl),
+      url: safeUrl(b.link || b.amazonUrl) || STORES[CONFIG.store].search(`${display} ${b.author || ''}`.trim()),
       hash: hash(display + b.author),
       search: fold(`${display} ${b.author} ${b.sub}`),
     };
   });
   BY_ID = new Map(BOOKS.map(b => [b.id, b]));
+  ROOMS = buildRooms(CONFIG, BOOKS);
+  const configured = CONFIG.picks.filter(p => BY_ID.has(p.id));
+  PICKS = configured.length ? configured
+    : [...BOOKS].sort((a, b) => RANK[a.rel] - RANK[b.rel] || a.order - b.order).slice(0, 5).map(b => ({ id: b.id, note: '' }));
 
   renderStats();
   renderHeroStack();
@@ -182,8 +190,11 @@ function renderStats() {
     books: BOOKS.length,
     rooms,
     shelves,
-    essentials: BOOKS.filter(b => b.rel === 'high').length,
+    essentials: shelfBooks().length,
     'rooms-word': numberWord(rooms),
+    'rooms-noun': rooms === 1 ? 'room' : 'rooms',
+    'picks-word': numberWord(PICKS.length),
+    'picks-noun': PICKS.length === 1 ? 'door' : 'doors',
   };
   $$('[data-stat]').forEach(n => { n.textContent = values[n.dataset.stat]; });
 }
@@ -202,16 +213,23 @@ function renderHeroStack() {
 
 function renderRibbon() {
   const track = $('[data-ribbon]');
-  const subs = [...new Set(BOOKS.map(b => b.sub))].filter(Boolean);
-  const pick = subs.filter((_, i) => i % 2 === 0).slice(0, 14);
+  let subs = [...new Set(BOOKS.map(b => b.sub))].filter(Boolean);
+  if (subs.length < 3) subs = [...new Set([...subs, ...Object.values(ROOMS).map(r => r.label)])];
+  let pick = subs.length > 14 ? subs.filter((_, i) => i % 2 === 0).slice(0, 14) : subs;
+  while (pick.length && pick.length < 10) pick = [...pick, ...pick];
   const run = () => pick.map(s => el('span', { text: s }));
   track.append(...run(), ...run());
 }
 
 /* ---------- shelf ---------- */
+function shelfBooks() {
+  const essentials = BOOKS.filter(b => b.rel === 'high');
+  return essentials.length >= 12 ? essentials : BOOKS;
+}
+
 function renderShelf() {
   const scroller = $('[data-shelf]');
-  const essentials = BOOKS.filter(b => b.rel === 'high');
+  const essentials = shelfBooks();
   // interleave rooms so the shelf reads as a mixed library, not grouped blocks
   const buckets = Object.keys(ROOMS).map(k => essentials.filter(b => b.cat === k));
   const mixed = [];
@@ -262,6 +280,7 @@ function renderShelf() {
 /* ---------- picks ---------- */
 function renderPicks() {
   const list = $('[data-picks]');
+  $('[data-picks-section]').hidden = PICKS.length < 3;
   PICKS.forEach((p, i) => {
     const b = BY_ID.get(p.id);
     if (!b) return;
@@ -270,10 +289,10 @@ function renderPicks() {
       el('p', { class: 'pick__no', text: `No. ${String(i + 1).padStart(2, '0')} — ${ROOMS[b.cat].name}` }),
       el('h3', { class: 'pick__title', text: b.display }),
       el('p', { class: 'pick__author', text: b.author }),
-      el('p', { class: 'pick__note', text: p.note }),
+      p.note && el('p', { class: 'pick__note', text: p.note }),
       el('div', { class: 'pick__meta' },
         el('span', { class: 'price', text: priceText(b) }),
-        b.url && el('a', { class: 'link-arrow', href: b.url, target: '_blank', rel: 'noopener noreferrer' }, 'Amazon', el('span', { 'aria-hidden': 'true', text: '↗' })),
+        b.url && el('a', { class: 'link-arrow', href: b.url, target: '_blank', rel: 'noopener noreferrer' }, linkLabel(b.url, CONFIG), el('span', { 'aria-hidden': 'true', text: '↗' })),
       ),
     ));
   });
@@ -284,7 +303,7 @@ function roomList() {
   return Object.entries(ROOMS)
     .map(([key, r]) => {
       const books = BOOKS.filter(b => b.cat === key);
-      const subs = [...new Set(books.map(b => b.sub))];
+      const subs = [...new Set(books.map(b => b.sub))].filter(Boolean);
       return { key, ...r, books, subs };
     })
     .filter(r => r.books.length)
@@ -417,14 +436,14 @@ function syncControls() {
 
   if (state.cat) {
     const books = BOOKS.filter(b => b.cat === state.cat);
-    const subs = [...new Set(books.map(b => b.sub))].sort();
+    const subs = [...new Set(books.map(b => b.sub))].filter(Boolean).sort();
     if (state.sub && !subs.includes(state.sub)) state.sub = '';
     ui.subs.replaceChildren(
       chip('Every shelf', '', books.length, null, () => setFilters({ sub: '' })),
       ...subs.map(s => chip(s, s, books.filter(b => b.sub === s).length, null, () => setFilters({ sub: state.sub === s ? '' : s }))),
     );
     $$('.chip', ui.subs).forEach(b => b.setAttribute('aria-pressed', String(b.dataset.value === state.sub)));
-    ui.subs.hidden = false;
+    ui.subs.hidden = subs.length < 2;
   } else {
     state.sub = '';
     ui.subs.hidden = true;
@@ -462,7 +481,7 @@ function card(b, i) {
       el('p', { class: 'card__author', text: b.author }),
       el('div', { class: 'card__foot' },
         el('span', { class: 'price', text: priceText(b) }),
-        b.rel === 'high' ? el('span', { class: 'tag', text: REL.high }) : (b.url && el('a', { class: 'link-arrow', href: b.url, target: '_blank', rel: 'noopener noreferrer', 'aria-label': `${b.display} on Amazon (opens in a new tab)` }, 'Amazon ↗')),
+        b.rel === 'high' ? el('span', { class: 'tag', text: REL.high }) : (b.url && el('a', { class: 'link-arrow', href: b.url, target: '_blank', rel: 'noopener noreferrer', 'aria-label': `${b.display} on ${linkLabel(b.url, CONFIG)} (opens in a new tab)` }, `${linkLabel(b.url, CONFIG)} ↗`)),
       ),
     ),
   );
@@ -514,7 +533,7 @@ function setupDialog() {
   });
 }
 
-const BASE_TITLE = document.title;
+let BASE_TITLE = document.title;
 
 function openBook(id, { push = true } = {}) {
   const b = BY_ID.get(id);
@@ -527,9 +546,9 @@ function openBook(id, { push = true } = {}) {
   dlg.shelf.textContent = b.sub || '—';
   dlg.rel.textContent = REL[b.rel] ?? '—';
   dlg.price.textContent = priceText(b);
-  if (b.url) { dlg.buy.href = b.url; dlg.buy.hidden = false; } else { dlg.buy.hidden = true; }
+  if (b.url) { dlg.buy.href = b.url; dlg.buy.hidden = false; $('[data-cfg="buy-label"]', dlg.buy).textContent = `Find it on ${linkLabel(b.url, CONFIG)}`; } else { dlg.buy.hidden = true; }
 
-  const related = BOOKS.filter(x => x.sub === b.sub && x.id !== b.id).sort((x, y) => RANK[x.rel] - RANK[y.rel]).slice(0, 4);
+  const related = BOOKS.filter(x => (b.sub ? x.sub === b.sub : x.cat === b.cat) && x.id !== b.id).sort((x, y) => RANK[x.rel] - RANK[y.rel]).slice(0, 4);
   dlg.relatedWrap.hidden = !related.length;
   dlg.related.replaceChildren(...related.map(r => el('li', {},
     el('button', { type: 'button', 'aria-label': `${r.display} by ${r.author}`, onclick: () => openBook(r.id) }, cover(r)))));
@@ -539,7 +558,7 @@ function openBook(id, { push = true } = {}) {
     p.set('book', String(id));
     history.replaceState(null, '', `${location.pathname}?${p}${location.hash}`);
   }
-  document.title = `${b.display} — Marginalia`;
+  document.title = `${b.display} — ${CONFIG.name}`;
   if (!dlg.root.open) dlg.root.showModal();
   dlg.root.scrollTop = 0;
 }

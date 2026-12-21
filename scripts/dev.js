@@ -92,6 +92,9 @@ module.exports = function devMode(app, { SITE_DIR, ADMIN_DIR, DATA_FILE }) {
 
   // Storefront, reading the live books.json so admin edits show up straight away.
   app.get(['/', '/index.html'], page(path.join(SITE_DIR, 'index.html'), 'site'));
+  // The builder uses relative paths, so it must be served at /create/ (with the slash).
+  app.use((req, res, next) => (req.path === '/create' ? res.redirect(301, '/create/') : next()));
+  app.get(['/create/', '/create/index.html'], page(path.join(SITE_DIR, 'create', 'index.html'), 'site'));
   app.get('/books.json', (req, res) => res.sendFile(DATA_FILE));
   app.use(express.static(SITE_DIR));
   app.use(page(path.join(SITE_DIR, '404.html'), 'site', 404));

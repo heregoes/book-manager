@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Make your own library — Marginalia</title>
+  <meta name="description" content="Turn your reading list into a beautiful library website. Upload a Goodreads export or spreadsheet, choose a name and colour, and put it online for free. No code needed.">
+  <meta name="theme-color" content="#f3eee4">
+  <meta property="og:title" content="Make your own library — Marginalia">
+  <meta property="og:description" content="Turn your reading list into a beautiful library website, free and without code.">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,0..100;1,9..144,300..700,0..100&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="create.css">
+  <script src="create.js" type="module"></script>
+</head>
+<body class="builder-page">
+  <a class="skip" href="#step-books">Skip to the form</a>
+
+  <header class="site-header is-scrolled">
+    <a class="wordmark" href="/" aria-label="Marginalia, home">Marginalia<span aria-hidden="true">.</span></a>
+    <p class="site-header__count mono builder-header__label">Make your own library</p>
+  </header>
+
+  <main class="builder">
+    <section class="builder__intro" aria-labelledby="builder-title">
+      <p class="eyebrow mono">Free · No code · Private</p>
+      <h1 class="display" id="builder-title">Your shelves,<br><em>your site.</em></h1>
+      <p class="lead">Turn your reading list into a library website like Marginalia, in four steps. Your list stays in this browser, nothing is uploaded to us.</p>
+    </section>
+
+    <div class="builder__grid">
+      <form class="builder__form" data-form novalidate>
+
+        <!-- 1. BOOKS -->
+        <fieldset class="step" id="step-books">
+          <legend><span class="step__no mono">01</span> Add your books</legend>
+
+          <label class="drop" data-drop>
+            <input type="file" accept=".csv,.tsv,.txt,.json,.xlsx,.xls,.numbers" multiple data-file class="visually-hidden">
+            <span class="drop__icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" width="40" height="40"><path d="M8 30V10l6-3v23M16 30V8h6v22M24 30l2-21 6 1-2 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M5 33h30" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </span>
+            <span class="drop__title">Drop your list here, or <u>choose a file</u></span>
+            <span class="drop__hint mono">CSV from Goodreads or a spreadsheet · TXT · JSON</span>
+          </label>
+
+          <details class="paste" data-paste-wrap>
+            <summary>Or type or paste your list</summary>
+            <label class="field">
+              <span class="field__label">One book per line, like <i>Middlemarch by George Eliot</i>. Start a line with # to make a room, like <i># Fiction</i>.</span>
+              <textarea rows="7" data-paste placeholder="# Fiction&#10;Middlemarch by George Eliot&#10;Things Fall Apart by Chinua Achebe&#10;&#10;# Poetry&#10;Leaves of Grass by Walt Whitman"></textarea>
+            </label>
+            <button class="btn btn--ghost btn--sm" type="button" data-paste-go>Use this list</button>
+          </details>
+
+          <div class="help">
+            <details>
+              <summary>Where do I get a list?</summary>
+              <ul>
+                <li><b>Goodreads:</b> open My Books, choose <i>Import and export</i>, then <i>Export library</i>. Drop the CSV file here. Your shelves become rooms and 5-star books are marked Essential.</li>
+                <li><b>Excel, Numbers or Google Sheets:</b> put titles in a column called <i>Title</i> and authors in <i>Author</i>. Optional columns: <i>Category</i>, <i>Price</i>, <i>Link</i>, <i>Rating</i>. Then save or download as CSV.</li>
+                <li><b>No list yet?</b> Type one above, or <button type="button" class="linklike" data-sample>try a sample list</button> to see how it works.</li>
+                <li><b>Updating a site you made before?</b> Drop the <i>books.json</i> and <i>site.json</i> files from your site folder here.</li>
+              </ul>
+            </details>
+          </div>
+
+          <div class="summary" data-summary hidden aria-live="polite">
+            <p class="summary__count"><span class="display-sm" data-count>0</span> <span data-count-label>books</span></p>
+            <p class="summary__meta mono" data-summary-meta></p>
+            <ul class="summary__rooms" data-summary-rooms></ul>
+            <a class="btn btn--ghost btn--sm preview-link" href="../?preview=1" target="_blank" rel="noopener">Open preview<span class="btn__arrow" aria-hidden="true">↗</span></a>
+            <button class="linklike" type="button" data-reset>Start over with a different list</button>
+          </div>
+          <p class="error" data-error role="alert" hidden></p>
+        </fieldset>
+
+        <!-- 2. NAME -->
+        <fieldset class="step" id="step-name">
+          <legend><span class="step__no mono">02</span> Name it</legend>
+          <label class="field">
+            <span class="field__label">Site name</span>
+            <input type="text" name="name" maxlength="60" placeholder="My Library" autocomplete="off">
+          </label>
+          <label class="field">
+            <span class="field__label">A short line under the name <span class="opt">(optional)</span></span>
+            <input type="text" name="tagline" maxlength="120" placeholder="A personal, hand-picked library">
+          </label>
+          <label class="field">
+            <span class="field__label">Big headline, up to 4 lines. Put a word between *stars* to make it <em>italic</em>.</span>
+            <textarea name="headline" rows="3" maxlength="200"></textarea>
+          </label>
+          <label class="field">
+            <span class="field__label">A sentence or two about your library</span>
+            <textarea name="intro" rows="3" maxlength="600"></textarea>
+          </label>
+        </fieldset>
+
+        <!-- 3. LOOK -->
+        <fieldset class="step" id="step-look">
+          <legend><span class="step__no mono">03</span> Choose the look</legend>
+          <div class="field">
+            <span class="field__label" id="accent-label">Accent colour</span>
+            <div class="swatches" role="radiogroup" aria-labelledby="accent-label" data-swatches></div>
+          </div>
+          <div class="field">
+            <span class="field__label" id="store-label">Where should "buy" links go?</span>
+            <div class="choices" role="radiogroup" aria-labelledby="store-label">
+              <label class="choice"><input type="radio" name="store" value="amazon" checked><span><b>Amazon</b><small>Widest choice</small></span></label>
+              <label class="choice"><input type="radio" name="store" value="bookshop"><span><b>Bookshop.org</b><small>Supports independent bookshops</small></span></label>
+            </div>
+            <p class="field__note">Links you already have in your list are kept.</p>
+          </div>
+        </fieldset>
+
+        <!-- 4. PUBLISH -->
+        <fieldset class="step" id="step-publish">
+          <legend><span class="step__no mono">04</span> Download and put it online</legend>
+          <button class="btn btn--accent btn--wide" type="button" data-download disabled>
+            <span data-download-label>Add your books first</span><span class="btn__arrow" aria-hidden="true">↓</span>
+          </button>
+
+          <ol class="howto">
+            <li><b>Unzip the file you downloaded.</b> On a Mac, double-click it. On Windows, right-click it and choose <i>Extract All</i>. You'll get a folder.</li>
+            <li><b>Open <a href="https://app.netlify.com/drop" target="_blank" rel="noopener noreferrer">app.netlify.com/drop</a></b> and sign up for a free Netlify account.</li>
+            <li><b>Drag the folder onto the page.</b> A few seconds later your library is online, at an address like <i>calm-river-123.netlify.app</i>.</li>
+            <li><b>Give it a better address</b> in Netlify under <i>Site configuration</i>, then <i>Change site name</i>. Share the link with anyone.</li>
+          </ol>
+
+          <details class="help">
+            <summary>Changing your library later</summary>
+            <p>Come back to this page. Your list and settings are saved in this browser. Make your changes, download again, then in Netlify open your site, go to <i>Deploys</i>, and drag the new folder onto the box at the bottom.</p>
+            <p>Using a different computer? Drop the <i>books.json</i> and <i>site.json</i> files from your site folder into step 1.</p>
+          </details>
+          <details class="help">
+            <summary>Other free places to host it</summary>
+            <p>The folder is an ordinary static website, so it works on any web host. <a href="https://pages.cloudflare.com" target="_blank" rel="noopener noreferrer">Cloudflare Pages</a> also lets you upload a folder without any code. GitHub Pages works too if you already use GitHub.</p>
+          </details>
+        </fieldset>
+
+        <p class="privacy mono">Everything happens in your browser. Your list is never uploaded to Marginalia.</p>
+      </form>
+
+      <aside class="preview" aria-label="Live preview">
+        <div class="preview__bar">
+          <span class="preview__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="preview__url mono" data-preview-url>your-library.netlify.app</span>
+          <div class="preview__modes" role="group" aria-label="Preview size">
+            <button type="button" class="preview__mode" data-mode="desktop" aria-pressed="true">Desktop</button>
+            <button type="button" class="preview__mode" data-mode="mobile" aria-pressed="false">Phone</button>
+          </div>
+        </div>
+        <div class="preview__stage" data-stage>
+          <div class="preview__empty" data-preview-empty>
+            <p class="display-sm">Your library <em>appears here.</em></p>
+            <p>Add a list in step 1, or <button type="button" class="linklike" data-sample>try a sample</button>.</p>
+          </div>
+          <iframe title="Preview of your library" data-frame hidden></iframe>
+        </div>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>

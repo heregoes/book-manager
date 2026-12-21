@@ -10,24 +10,27 @@
   <meta property="og:title" content="Marginalia — Books for the long conversation">
   <meta property="og:description" content="A hand-curated library of 379 books on God, the mind, Africa, power and the stories that hold them together.">
   <meta name="twitter:card" content="summary">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,0..100;1,9..144,300..700,0..100&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
-  <link rel="stylesheet" href="/styles.css">
-  <link rel="preload" href="/books.json" as="fetch" crossorigin>
-  <script src="/app.js" type="module"></script>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preload" href="books.json" as="fetch" crossorigin>
+  <link rel="preload" href="site.json" as="fetch" crossorigin>
+  <link rel="modulepreload" href="config.js">
+  <script src="app.js" type="module"></script>
 </head>
 <body>
   <a class="skip" href="#catalogue">Skip to the catalogue</a>
 
   <header class="site-header" id="top">
-    <a class="wordmark" href="/" aria-label="Marginalia, home">Marginalia<span aria-hidden="true">.</span></a>
+    <a class="wordmark" href="/" aria-label="Marginalia, home" data-cfg="wordmark">Marginalia<span aria-hidden="true">.</span></a>
     <nav class="site-nav" aria-label="Primary">
       <a href="#shelf">The Shelf</a>
       <a href="#picks">Starting points</a>
       <a href="#rooms">Rooms</a>
       <a href="#catalogue">Catalogue</a>
+      <a href="/create/" class="site-nav__make" data-promote>Make your own</a>
     </nav>
     <p class="site-header__count mono"><span data-stat="books">379</span>&nbsp;vols.</p>
   </header>
@@ -35,8 +38,8 @@
   <main>
     <!-- HERO -->
     <section class="hero" aria-labelledby="hero-title">
-      <p class="eyebrow mono hero__eyebrow"><span>Vol. I</span><span aria-hidden="true">—</span><span>An independent, hand-curated library</span></p>
-      <h1 class="hero__title" id="hero-title">
+      <p class="eyebrow mono hero__eyebrow"><span>Vol. I</span><span aria-hidden="true">—</span><span data-cfg="tagline">An independent, hand-curated library</span></p>
+      <h1 class="hero__title" id="hero-title" data-cfg="headline">
         <span class="line"><span>Books for</span></span>
         <span class="line"><span>the <em>long</em></span></span>
         <span class="line"><span>conversation.</span></span>
@@ -49,7 +52,7 @@
           <div><dt>Shelves</dt><dd data-stat="shelves">38</dd></div>
         </dl>
         <div class="hero__lead">
-          <p class="lead">A shelf of books on God, the mind, Africa, power, and the stories that hold them together. Gathered slowly, one recommendation at a time.</p>
+          <p class="lead" data-cfg="intro">A shelf of books on God, the mind, Africa, power, and the stories that hold them together. Gathered slowly, one recommendation at a time.</p>
           <a class="btn btn--ink" href="#catalogue"><span>Browse the catalogue</span><span class="btn__arrow" aria-hidden="true">↓</span></a>
         </div>
       </div>
@@ -78,10 +81,10 @@
     </section>
 
     <!-- PICKS -->
-    <section class="picks" id="picks" aria-labelledby="picks-title">
+    <section class="picks" data-picks-section id="picks" aria-labelledby="picks-title">
       <header class="picks__head">
         <p class="eyebrow mono">02 — Starting points</p>
-        <h2 class="display" id="picks-title" data-reveal>Five doors<br>into the <em>library.</em></h2>
+        <h2 class="display" id="picks-title" data-reveal><span data-stat="picks-word">Five</span> <span data-stat="picks-noun">doors</span><br>into the <em>library.</em></h2>
       </header>
       <ol class="picks__list" data-picks></ol>
     </section>
@@ -90,7 +93,7 @@
     <section class="rooms" id="rooms" aria-labelledby="rooms-title">
       <header class="rooms__head">
         <p class="eyebrow mono">03 — The rooms</p>
-        <h2 class="display" id="rooms-title" data-reveal><span data-stat="rooms-word">Nine</span> rooms,<br><em>one conversation.</em></h2>
+        <h2 class="display" id="rooms-title" data-reveal><span data-stat="rooms-word">Nine</span> <span data-stat="rooms-noun">rooms</span>,<br><em>one conversation.</em></h2>
       </header>
       <ul class="rooms__list" data-rooms></ul>
       <div class="rooms__preview" aria-hidden="true" data-rooms-preview></div>
@@ -138,6 +141,15 @@
         <button class="btn btn--ghost" type="button" data-more hidden>Show more books</button>
       </div>
     </section>
+    <!-- MAKE YOUR OWN (shown on the flagship site only) -->
+    <section class="maker" aria-labelledby="maker-title" data-promote>
+      <p class="eyebrow mono">05 — Make your own</p>
+      <h2 class="display" id="maker-title" data-reveal>Your shelves,<br><em>your site.</em></h2>
+      <div class="maker__body" data-reveal>
+        <p class="lead">Turn your own reading list into a library like this one. Drop in a Goodreads export or a spreadsheet, pick a name and a colour, and download a site you can put online for free in a couple of minutes. No code, and your list never leaves your browser.</p>
+        <a class="btn btn--ink" href="/create/"><span>Make your library</span><span class="btn__arrow" aria-hidden="true">→</span></a>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
@@ -148,7 +160,7 @@
       </div>
       <div>
         <p class="eyebrow mono">Buying</p>
-        <p>Marginalia doesn't sell books directly. Each title links to its listing on Amazon. Prices are indicative and may have changed.</p>
+        <p data-cfg="buying">Marginalia doesn't sell books directly. Each title links to its listing on Amazon. Prices are indicative and may have changed.</p>
       </div>
       <div>
         <p class="eyebrow mono">Navigate</p>
@@ -156,12 +168,13 @@
           <li><a href="#shelf">The Shelf</a></li>
           <li><a href="#picks">Starting points</a></li>
           <li><a href="#rooms">Rooms</a></li>
+          <li data-promote><a href="/create/">Make your own</a></li>
           <li><a href="#top">Back to top ↑</a></li>
         </ul>
       </div>
     </div>
-    <p class="site-footer__mark" aria-hidden="true">Marginalia<span>.</span></p>
-    <p class="site-footer__legal mono"><span>© <span data-year>2026</span> Marginalia</span><span>Read slowly. Read well.</span></p>
+    <p class="site-footer__mark" aria-hidden="true" data-cfg="wordmark">Marginalia<span>.</span></p>
+    <p class="site-footer__legal mono"><span>© <span data-year>2026</span> <span data-cfg="name">Marginalia</span></span><span>Read slowly. Read well.</span></p>
   </footer>
 
   <dialog class="book-dialog" data-dialog aria-labelledby="dialog-title">
@@ -177,8 +190,8 @@
           <div><dt>Standing</dt><dd data-dialog-rel></dd></div>
           <div><dt>Listed at</dt><dd data-dialog-price></dd></div>
         </dl>
-        <a class="btn btn--accent" data-dialog-buy target="_blank" rel="noopener noreferrer"><span>Find it on Amazon</span><span class="btn__arrow" aria-hidden="true">↗</span></a>
-        <p class="book-dialog__note">Opens Amazon in a new tab. Prices are indicative.</p>
+        <a class="btn btn--accent" data-dialog-buy target="_blank" rel="noopener noreferrer"><span data-cfg="buy-label">Find it on Amazon</span><span class="btn__arrow" aria-hidden="true">↗</span></a>
+        <p class="book-dialog__note" data-cfg="buy-note">Opens Amazon in a new tab. Prices are indicative.</p>
         <div class="book-dialog__related" data-dialog-related-wrap>
           <p class="eyebrow mono">Also on this shelf</p>
           <ul data-dialog-related></ul>
