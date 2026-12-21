@@ -2,6 +2,21 @@
 
 A simple local web app for managing your book list. All data is stored in `books.json`.
 
+## Public storefront (Marginalia)
+
+`site/` holds the public, read-only storefront: generated typographic covers, a browsable shelf,
+rooms, a filterable catalogue and shareable book links (`?book=<id>`, `?cat=`, `?q=`).
+It is deployed to Vercel as static files; it never talks to the Express API.
+
+```bash
+npm run build     # copies site/ + books.json into dist/
+npm run preview   # builds and serves dist/ at http://localhost:4791
+```
+
+Deploy with `vercel --prod`. `vercel.json` sets the build and security headers, and
+`.vercelignore` keeps `server.js` (which has unauthenticated write endpoints) out of the deployment.
+Edit books locally with `npm start`, then redeploy to publish changes.
+
 ## Setup
 
 ```bash
@@ -28,7 +43,10 @@ book-manager/
 ├── server.js        # Express API server
 ├── books.json       # Your data (edit or back this up directly)
 ├── public/
-│   └── index.html   # Frontend UI
+│   └── index.html   # Local admin UI
+├── site/            # Public storefront (deployed to Vercel)
+├── scripts/
+│   └── build-site.mjs
 └── package.json
 ```
 

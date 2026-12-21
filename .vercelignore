@@ -1,0 +1,8 @@
+# Only the static storefront is deployed. The Express admin (server.js, public/)
+# has unauthenticated write endpoints and must never be exposed publicly.
+server.js
+public
+docs
+node_modules
+dist
+.env*
